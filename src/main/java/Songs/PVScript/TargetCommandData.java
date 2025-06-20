@@ -1,0 +1,10 @@
+package Songs.PVScript;
+
+import java.time.Duration;
+
+public class TargetCommandData {
+    Duration TargetTime;
+    Duration ButtonTime;
+
+
+}

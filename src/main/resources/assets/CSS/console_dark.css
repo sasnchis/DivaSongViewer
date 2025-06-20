@@ -1,0 +1,9 @@
+.pane{
+    -fx-background-color: black;
+    -fx-hbar-policy: disable;
+}
+
+.text-area {
+    -fx-control-inner-background:#000000;
+    -fx-text-fill: #c9c9c9;
+}

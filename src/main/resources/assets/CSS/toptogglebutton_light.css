@@ -1,0 +1,11 @@
+.toggle-button {
+    -fx-background-color: ghostwhite;
+    -fx-font-size: 14px;
+    -fx-border-radius: 5px;
+    -fx-border-color: gray;
+    -fx-background-insets: 1, 1 1 1 1;
+    -fx-text-fill: black;
+}
+.toggle-button:selected {
+    -fx-background-color: #3da4cb;
+}

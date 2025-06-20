@@ -1,0 +1,6 @@
+#root {
+    -fx-background-color: gray;
+    -fx-font-size: 14px;
+    -fx-border-color: ghostwhite;
+    -fx-border-insets: 1 0 0 1 0;
+}

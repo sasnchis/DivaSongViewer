@@ -1,0 +1,7 @@
+
+#ui_top {
+    -fx-background-color: gray;
+    -fx-font-size: 14px;
+    -fx-border-color: darkgray;
+    -fx-border-width: 0 0 2 0;
+}

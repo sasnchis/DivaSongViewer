@@ -1,0 +1,14 @@
+#top_menu {
+    -fx-background-color: gray;
+    -fx-border-color: darkgray;
+    -fx-border-width: 0 0 2 0;
+}
+
+#top_menu:hover {
+    -fx-background-color: lightgray;
+}
+
+.label {
+    -fx-font-size: 14px;
+    -fx-text-fill: #dadada;
+}

@@ -1,0 +1,9 @@
+#expand_button {
+    -fx-background-color: gray;
+    -fx-border-color: darkgray;
+    -fx-border-width: 0 0 2 0;
+}
+
+#expand_button:hover {
+    -fx-background-color: LIGHTGRAY;
+}
