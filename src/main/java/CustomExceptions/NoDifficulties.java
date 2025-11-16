@@ -1,8 +1,8 @@
 package CustomExceptions;
 
 
-import PVDB.PvDbUnit;
-import Songs.Songs;
+import Objects.PVDB.PvDbUnit;
+import Objects.Songs.Songs;
 
 public class NoDifficulties extends Exception {
     private final Songs song;
@@ -13,9 +13,10 @@ public class NoDifficulties extends Exception {
 
     @Override
     public String toString() {
-        StringBuilder output = new StringBuilder(song.getName() + ", id: " + song.getId());
+        StringBuilder output = new StringBuilder(song.getName() + ", id: " + song.getId() + " from " + song.getMod());
+        output.append(" | ");
             for (PvDbUnit pvDbUnit : song.getPvDb().getDifficulty())
-                output.append(pvDbUnit.toString());
+                output.append(pvDbUnit.toString()).append(" | ");
         return output.toString();
     }
 

@@ -1,7 +1,7 @@
 package Graphics.CustomUI;
 
 import Interfaces.Resizeable;
-import Songs.PVScript.ScriptTime;
+import Objects.PVScript.ScriptTime;
 import javafx.beans.value.ChangeListener;
 import javafx.scene.control.Label;
 import javafx.scene.control.Slider;

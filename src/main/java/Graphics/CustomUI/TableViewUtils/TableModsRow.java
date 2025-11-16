@@ -3,20 +3,19 @@ package Graphics.CustomUI.TableViewUtils;
 import Graphics.Apps.Main.Components;
 import Graphics.CustomUI.ContextMenus.EasyContextMenu;
 import Graphics.CustomUI.Design.RowDesigner;
+import Graphics.CustomUI.ModsShowing.ModsTableView;
 import Graphics.Patterns.Styles;
 import CustomExceptions.LogsTypes;
 import Folders.CustomFolder;
-import Mods.Mods;
-import Mods.ModsLogic.ModsType;
+import Objects.Mods.Mods;
+import Objects.Mods.ModsLogic.ModsType;
 import Utility.OpenWebPage;
-import Songs.SongLogic.SongsInformation.DivaFind;
+import Objects.Songs.SongLogic.SongsInformation.DivaFind;
 import Utility.Logs;
 import Utility.MyUtilities;
-import Resourses.App.ProgramStatus;
+import Settings.ProgramStatus;
 import javafx.scene.control.MenuItem;
-import javafx.scene.input.KeyCode;
-import javafx.scene.input.KeyEvent;
-import javafx.scene.input.MouseEvent;
+import javafx.scene.input.*;
 import javafx.scene.layout.*;
 
 import java.net.URL;
@@ -24,6 +23,8 @@ import java.util.ArrayList;
 import java.util.Collections;
 
 public class TableModsRow extends StylizedTableRow<Mods> {
+    private static final DataFormat SERIALIZED_MIME_TYPE = new DataFormat("application/x-java-serialized-object");
+
     public TableModsRow() {
 
         this.addEventFilter(KeyEvent.KEY_PRESSED, keyEvent -> {
@@ -72,7 +73,46 @@ public class TableModsRow extends StylizedTableRow<Mods> {
             }
         });
 
-
+        setOnDragDetected(e -> {
+            if (!ProgramStatus.SONG_UPDATED.get()) return;
+            if (!ModsTableView.getCurPriority().startsWith("Priority")) return;
+            if (!isEmpty()) {
+                Integer index = getIndex();
+                Dragboard db = startDragAndDrop(TransferMode.MOVE);
+                db.setDragView(snapshot(null, null));
+                ClipboardContent cc = new ClipboardContent();
+                cc.put(SERIALIZED_MIME_TYPE, index);
+                db.setContent(cc);
+                e.consume();
+            }
+        });
+        setOnDragOver(e -> {
+            if (!ProgramStatus.SONG_UPDATED.get()) return;
+            if (!ModsTableView.getCurPriority().startsWith("Priority")) return;
+            Dragboard db = e.getDragboard();
+            if (db.hasContent(SERIALIZED_MIME_TYPE)) {
+                if (getIndex() != (Integer) db.getContent(SERIALIZED_MIME_TYPE)) {
+                    e.acceptTransferModes(TransferMode.COPY_OR_MOVE);
+                    e.consume();
+                }
+            }
+        });
+        setOnDragDropped(e -> {
+            if (!ProgramStatus.SONG_UPDATED.get()) return;
+            if (!ModsTableView.getCurPriority().startsWith("Priority")) return;
+            Dragboard db = e.getDragboard();
+            if (db.hasContent(SERIALIZED_MIME_TYPE)) {
+                int draggedIndex = (Integer) db.getContent(SERIALIZED_MIME_TYPE);
+                Mods draggedMod = getTableView().getItems().remove(draggedIndex);
+                int dropIndex = isEmpty() ? getTableView().getItems().size() : getIndex();
+                getTableView().getItems().add(dropIndex, draggedMod);
+                e.setDropCompleted(true);
+                getTableView().getSelectionModel().clearSelection();
+                getTableView().getSelectionModel().select(dropIndex);
+                ((ModsTableView) getTableView()).updateLoadOrder();
+                e.consume();
+            }
+        });
         initContextMenu();
 
     }
@@ -90,12 +130,13 @@ public class TableModsRow extends StylizedTableRow<Mods> {
             Mods mod = getItem();
             if (mod == null) return;
             if (mod.getJson() != null && mod.getJson().getHomepage() != null) {
-
                 try {
                     OpenWebPage.openWebpage(new URL(mod.getJson().getHomepage()));
                 } catch (Exception e) {
                     Logs.out(LogsTypes.CRITICAL, "Can't open webpage");
                 }
+            } else {
+                Logs.out(LogsTypes.WARNING, "Mod hasn't webpage in mod.json");
             }
         });
         menu.add((new MenuItem("Go to songs")), actionEvent -> {

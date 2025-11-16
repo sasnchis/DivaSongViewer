@@ -1,21 +1,22 @@
 package Graphics.CustomUI.TableViewUtils;
 
+import ProcessWork.DivaSongProcess;
 import Graphics.Apps.Main.Components;
 import Graphics.CustomUI.ContextMenus.EasyContextMenu;
-import Graphics.Patterns.Styles;
 import CustomExceptions.LogsTypes;
 import Folders.BaseFile;
 import Folders.CustomFolder;
-import Mods.Mods;
+import Objects.Mods.Mods;
+import Utility.MyUtilities;
 import Utility.OpenWebPage;
-import PVDB.PVDB;
-import PVDB.PvDbTypes.PvDb_2_Type;
-import Songs.SongLogic.SongLogic;
-import Songs.Songs;
-import Songs.SongLogic.SongsInformation.SongStatus;
+import Objects.PVDB.PVDB;
+import Objects.PVDB.PvDbTypes.PvDb_2_Type;
+import Objects.Songs.SongLogic.SongLogic;
+import Objects.Songs.Songs;
+import Objects.Songs.SongLogic.SongsInformation.SongStatus;
 import Utility.Logs;
 import Utility.ReadersAndWriters.TxtWriter;
-import Resourses.App.ProgramStatus;
+import Settings.ProgramStatus;
 import javafx.scene.control.Menu;
 import javafx.scene.control.MenuItem;
 import javafx.scene.input.MouseEvent;
@@ -27,7 +28,6 @@ public class TableSongRow extends StylizedTableRow<Songs> {
 
     public TableSongRow() {
         this.addEventFilter(MouseEvent.MOUSE_PRESSED, mouseEvent -> {
-
             if (!ProgramStatus.SONG_UPDATED.get()) {
                 mouseEvent.consume();
                 return;
@@ -75,9 +75,17 @@ public class TableSongRow extends StylizedTableRow<Songs> {
                 }
             }
         });
-        modMenu.getItems().addAll(modCopy, modOpenExplorer, modOpenBrowser);
+        MenuItem copyLink = new MenuItem("Copy Link");
+        copyLink.setOnAction(actionEvent -> {
+            if (getItem() == null) return;
+            Mods mod = getItem().getMod();
+            if (mod.getJson() != null && mod.getJson().getHomepage() != null) {
+                MyUtilities.setClipboard(mod.getJson().getHomepage());
+            }
+        });
+        modMenu.getItems().addAll(modCopy, modOpenExplorer, modOpenBrowser, copyLink);
         menu.getItems().add(modMenu);
-        menu.add(new MenuItem("Show song PVDB"), actionEvent -> {
+        menu.add(new MenuItem("Show song PvDb"), actionEvent -> {
             Songs song = getItem();
             TxtWriter writer = new TxtWriter("TEMP", "song_" + song);
             writer.tempFile();
@@ -91,7 +99,7 @@ public class TableSongRow extends StylizedTableRow<Songs> {
                 }
             }
         });
-        menu.add(new MenuItem("Show mod PVDB"), actionEvent -> {
+        menu.add(new MenuItem("Show mod PvDb (full)"), actionEvent -> {
             Songs song = getItem();
             String path = song.getMod().getTargetDir();
             try {
@@ -143,6 +151,7 @@ public class TableSongRow extends StylizedTableRow<Songs> {
 //                        filter(unit -> unit.getBase().contains("script_file_name"))
 //                        .collect(Collectors.toCollection(ArrayList::new));
 //                String getting = Difficulty_3_Level.EXTREME.getPvdb();
+//
 //                for (PvDbUnit toFind : scriptFiles) {
 //                    if (toFind.getBase().contains(getting)) {
 //                        pathToScript = new File(pathToScript + "\\" + toFind.getText().replace("/", "\\"));
@@ -151,36 +160,29 @@ public class TableSongRow extends StylizedTableRow<Songs> {
 //                System.out.println(pathToScript);
 //                PVScript script = new PVScript(pathToScript);
 //                script.parse();
-//                SongLogic songLogic = new SongLogic(song);
-//                songLogic.openComfy(script);
-//                System.out.println(script);
+//                script.getPVTimingsList().forEach(System.out::println);
 //
 //            } catch (Exception e) {
-//                Logs.out(LogsTypes.CRITICAL, "Can't decrypt script " + e.getMessage());
+//                e.printStackTrace();
+//                Logs.out(LogsTypes.CRITICAL, "Can't decrypt script." + e.getMessage());
 //            }
 //        });
+        menu.add(new MenuItem("Select in Diva"),  actionEvent -> {
+            Songs song = getItem();
+            if (song == null) return;
+            try {
+                if (song.getMod().getConfig().getStatus() && !song.isHided())
+                    DivaSongProcess.changeID(song.getId(), 4);
+            } catch (Exception e) {
+                Logs.out(LogsTypes.WARNING, "Can't select song in Diva. ");
+                e.printStackTrace();
+            }
+        });
         super.setContextMenu(menu);
     }
 
     @Override
     protected void updateItem(Songs song, boolean empty) {
-        // TODO
         super.updateItem(song, empty);
-//        setBackground(MyBackgrounds.SongDefault);
-//        if (empty || song == null) {
-//        } else {
-//            if (song.isConflicted()) {
-//                this.setBackground(MyBackgrounds.SongConflicted);
-//            } else if (Globals.SONG_LIST.getSongsWithSameIds(song) >= 2) {
-//                this.setBackground(MyBackgrounds.SongDuplicate);
-//            }
-//            if (this.isSelected())
-//                this.setBackground(MyBackgrounds.selected);
-//        }
-    }
-
-    @Override
-    public void setStyle(Styles style) {
-
     }
 }

@@ -1,0 +1,17 @@
+.label {
+    -fx-font-size: 12px;
+    -fx-font-family: Verdana;
+    -fx-text-fill: ghostwhite;
+}
+.text-field {
+    -fx-font-size: 10px;
+    -fx-font-family: Verdana;
+    -fx-text-fill: ghostwhite;
+    -fx-border-width: 1 1 1 1;
+    -fx-border-color: lightgray;
+    -fx-background-color: #737373;
+}
+.button {
+    -fx-text-fill: ghostwhite;
+    -fx-background-color: gray;
+}

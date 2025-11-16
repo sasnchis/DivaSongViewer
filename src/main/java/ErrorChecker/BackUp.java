@@ -3,9 +3,8 @@ package ErrorChecker;
 import CustomExceptions.IncorrectFile;
 import CustomExceptions.LogsTypes;
 import Folders.BinFile;
-import Folders.DivaFolder;
-import Mods.Mods;
-import Mods.ModsLogic.ModsType;
+import Objects.Mods.Mods;
+import Objects.Mods.ModsLogic.ModsType;
 import Utility.Logs;
 
 import java.io.File;
@@ -16,6 +15,8 @@ import java.time.LocalDate;
 import java.time.LocalTime;
 import java.time.format.DateTimeFormatter;
 import java.util.Collection;
+
+import static Settings.ProgramSettings.DIVA_PATH;
 
 public class BackUp {
     public static void backupSPRDB(Collection<Mods> modsList) {
@@ -73,7 +74,7 @@ public class BackUp {
                     }
                 } catch (FileAlreadyExistsException ignored) {
                 } catch (IOException e) {
-                    Logs.out(LogsTypes.BACKUP_WARNING, "Can't backup PVDB for " + mod + " error: " + e);
+                    Logs.out(LogsTypes.BACKUP_WARNING, "Can't backup Objects.PVDB for " + mod + " error: " + e);
                     return false;
                 }
         }
@@ -82,9 +83,9 @@ public class BackUp {
     }
 
     private static File creatingPath(String name) throws IOException {
-        DivaFolder divaFolder = new DivaFolder();
+        String divaFolder = new File(DIVA_PATH.get()).getParent();
         DateTimeFormatter dtf = DateTimeFormatter.ofPattern("HH mm");
-        File backupFolder = new File(divaFolder.getPathString() + "\\SongViewerBackups\\" + name + " " + LocalDate.now() + " " + LocalTime.now().format(dtf));
+        File backupFolder = new File(divaFolder + "\\SongViewerBackups\\" + name + " " + LocalDate.now() + " " + LocalTime.now().format(dtf));
         creatingPath(backupFolder);
         return backupFolder;
     }

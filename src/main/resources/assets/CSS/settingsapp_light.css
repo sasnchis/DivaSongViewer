@@ -1,0 +1,6 @@
+#setting_app_root {
+    -fx-background-color: ghostwhite;
+    -fx-font-size: 14px;
+    -fx-border-color: gray;
+    -fx-border-insets: 1 0 0 1 0;
+}

@@ -3,7 +3,7 @@ package Graphics.CustomUI.ModsShowing;
 import Graphics.Patterns.StylizedLabel;
 import CustomExceptions.IncorrectFile;
 import CustomExceptions.LogsTypes;
-import Mods.Mods;
+import Objects.Mods.Mods;
 import Utility.Logs;
 import Resourses.App.Globals;
 

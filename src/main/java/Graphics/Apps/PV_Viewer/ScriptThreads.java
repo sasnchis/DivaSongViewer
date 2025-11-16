@@ -1,10 +1,14 @@
 package Graphics.Apps.PV_Viewer;
 
 import Interfaces.MyAction;
-import Songs.PVScript.Targets.TargetInfo;
-import Songs.PVScript.Targets.TargetList;
+import Objects.PVScript.PVScriptDecriptor.PVCommand;
+import Objects.PVScript.PVScriptDecriptor.PVCommandType;
+import Objects.PVScript.PVScriptTimings;
+import Objects.PVScript.Targets.TargetInfo;
+import Objects.PVScript.Targets.TargetList;
 import javafx.application.Platform;
 
+import java.util.ArrayList;
 import java.util.Collection;
 import java.util.stream.Collectors;
 
@@ -14,6 +18,7 @@ public class ScriptThreads {
     private long currentPosition;
     private long end;
     private ScriptBase scriptBase;
+    private ArrayList<PVScriptTimings> scriptTimings;
     public static int targetFPS = 60;
     public static boolean isPaused = false;
 
@@ -42,20 +47,6 @@ public class ScriptThreads {
     });
 
     /**
-     *  Pause timer
-     */
-    public static void pause() {
-        isPaused = true;
-    }
-
-    /**
-     * Unpause timer
-      */
-    public static void unpause() {
-        isPaused = false;
-    }
-
-    /**
      * Pause thread, when isPaused = true,
      * method cycled
      */
@@ -73,7 +64,8 @@ public class ScriptThreads {
      */
     private final Thread setter = new Thread(() -> {
         while (currentPosition <= end) {
-            update();
+            updateTargets();
+            updateLyrics();
         }
     });
 
@@ -84,6 +76,19 @@ public class ScriptThreads {
         currentPosition = time;
     }
 
+    /**
+     *  Pause timer
+     */
+    public static void pause() {
+        isPaused = true;
+    }
+
+    /**
+     * Unpause timer
+     */
+    public static void unpause() {
+        isPaused = false;
+    }
     /**
      * Update method
      *
@@ -105,7 +110,7 @@ public class ScriptThreads {
      * <p>{@code @flyStart} - time when the note appears on the screen and fly, equals {@code @flyEnd - (@flyingTime * 2)}</p>
      *
      */
-    private void update() {
+    private void updateTargets() {
         long startFrame = System.nanoTime();
         // 1
         Collection<TargetInfo> list = targetList.parallelStream().
@@ -144,6 +149,23 @@ public class ScriptThreads {
     }
 
     /**
+     * Update Lyrics in ScriptBase
+     */
+    private void updateLyrics() {
+        ArrayList<PVScriptTimings> timings = scriptTimings.stream().
+                filter(commandTime -> currentPosition > commandTime.getTime() && commandTime.contains(PVCommandType.Lyric))
+                .collect(Collectors.toCollection(ArrayList::new));
+        try {
+            PVCommand lyricCommand = timings.get(timings.size() - 1).getByType(PVCommandType.Lyric).get(0);
+//            System.out.println(lyricCommand);
+            scriptBase.setLyrics(lyricCommand);
+        } catch (Exception e) {
+            scriptBase.setLyrics(null);
+        }
+    }
+
+
+    /**
      * Set EndTime for script
      */
     public void setEnd(long l) {
@@ -155,6 +177,13 @@ public class ScriptThreads {
      */
     public void setTargetList(TargetList list) {
         targetList = list;
+    }
+
+    /**
+     * Set PVCommands with Time
+     */
+    public void setScriptTimings(ArrayList<PVScriptTimings> scriptTimings) {
+        this.scriptTimings = scriptTimings;
     }
 
     /**
@@ -182,10 +211,14 @@ public class ScriptThreads {
      * ShutDown all threads
      */
     public void exit() {
-        timer.interrupt();
-        setter.interrupt();
-        forward.interrupt();
-        backward.interrupt();
+        try { timer.interrupt();
+        } catch (Exception ignored) { }
+        try { setter.interrupt();
+        } catch (Exception ignored) { }
+        try { forward.interrupt();
+        } catch (Exception ignored) { }
+        try { backward.interrupt();
+        } catch (Exception ignored) { }
     }
 
     /**
@@ -200,7 +233,7 @@ public class ScriptThreads {
         if ((!forward.isPaused() && !backward.isPaused())) return;
         currentPosition += forward.getStep();
         currentPosition = Math.min(currentPosition, end);
-        update();
+        updateTargets();
     };
 
     private final MyAction backwardAction = () -> {
@@ -208,7 +241,7 @@ public class ScriptThreads {
         if ((!forward.isPaused() && !backward.isPaused())) return;
         currentPosition -= backward.getStep();
         currentPosition = Math.max(0, currentPosition);
-        update();
+        updateTargets();
     };
 
 }

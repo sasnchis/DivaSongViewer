@@ -1,8 +1,7 @@
 package Utility.ReadersAndWriters;
 
 import CustomExceptions.LogsTypes;
-import Graphics.Apps.SettingsApp.SettingsMain;
-import Mods.Mods;
+import Objects.Mods.Mods;
 import Utility.Logs;
 import Utility.MyUtilities;
 import Resourses.App.Globals;
@@ -11,6 +10,9 @@ import java.io.File;
 import java.io.IOException;
 import java.util.ArrayList;
 import java.util.Arrays;
+import java.util.Collection;
+
+import static Settings.ProgramSettings.DIVA_PATH;
 
 public class DivaModLoaderConfig extends TxtReader {
     private static ArrayList<String> currentModsPriority;
@@ -21,7 +23,7 @@ public class DivaModLoaderConfig extends TxtReader {
     }
 
     public DivaModLoaderConfig() {
-        super(new File(SettingsMain.DivaPath.get()).getParent(), "config.toml");
+        super(new File(DIVA_PATH.get()).getParent(), "config.toml");
     }
 
     public boolean getEnabled() {
@@ -52,7 +54,7 @@ public class DivaModLoaderConfig extends TxtReader {
         return MyUtilities.strGetAfterEquals(findText("version")).trim().replace("\"", "");
     }
 
-    public ArrayList<String> getModsPriority() {
+    public ArrayList<String> getPriorityAsStringList() {
         String s = MyUtilities.strGetAfterEquals(findText("priority")).trim();
         s = s.substring(1);
         s = s.substring(0, s.length()-1);
@@ -63,8 +65,16 @@ public class DivaModLoaderConfig extends TxtReader {
         return output;
     }
 
+    public ArrayList<Mods> getModsPriority() {
+        ArrayList<Mods> output = new ArrayList<>();
+        for (String s : getPriorityAsStringList()) {
+            output.add(Globals.MOD_LIST.parallelStream().filter(mod -> mod.toString().equals(s)).findFirst().get());
+        }
+        return output;
+    }
+
     public ArrayList<String> addMod(int position, Mods toAdd) {
-        ArrayList<String> alreadyExists = getModsPriority();
+        ArrayList<String> alreadyExists = getPriorityAsStringList();
         ArrayList<String> output = new ArrayList<>();
         for (int i = 0; i < alreadyExists.size(); i++) {
             if (i == position) output.add(toAdd.toString());
@@ -72,9 +82,35 @@ public class DivaModLoaderConfig extends TxtReader {
         }
         return output;
     }
+    private ArrayList<String> getModsAsString(Collection<Mods> mods) {
+        ArrayList<String> output = new ArrayList<>();
+        for (Mods mod : mods) {
+            output.add(mod.toString());
+        }
+        return output;
+    }
+
+    public void setNewLoadOrder(Collection<Mods> mods) throws IOException {
+        TxtWriter writer = new TxtWriter(this.file);
+        String oldMods = MyUtilities.strGetAfterEquals(findText("priority")).trim();
+        String newMods = generateString(getModsAsString(mods));
+        writer.replaceText(oldMods, newMods);
+    }
+
+    public void changePriority(int position, Mods mod) throws IOException {
+        ArrayList<Mods> mods = getModsPriority();
+        if (!mods.contains(mod)) return;
+        mods.remove(mod);
+        if (position > mods.size()) mods.add(mod);
+        else mods.add(position, mod);
+        TxtWriter writer = new TxtWriter(this.file);
+        String oldMods = MyUtilities.strGetAfterEquals(findText("priority")).trim();
+        String newMods = generateString(getModsAsString(mods));
+        writer.replaceText(oldMods, newMods);
+    }
 
     public ArrayList<String> removeMod(Mods toAdd) {
-        ArrayList<String> alreadyExists = getModsPriority();
+        ArrayList<String> alreadyExists = getPriorityAsStringList();
         ArrayList<String> output = new ArrayList<>();
         for (String alreadyExist : alreadyExists) {
             if (alreadyExist.equals(toAdd.toString())) continue;
@@ -108,8 +144,12 @@ public class DivaModLoaderConfig extends TxtReader {
     }
 
     public static ArrayList<String> getCurrentModsPriority() {
-        if (currentModsPriority == null) currentModsPriority = Globals.DML_CONFIG.getModsPriority();
+        if (currentModsPriority == null) currentModsPriority = Globals.DML_CONFIG.getPriorityAsStringList();
         return currentModsPriority;
+    }
+
+    public void updatePriority() {
+        currentModsPriority = getPriorityAsStringList();
     }
 
     public static int getPriority(Mods mod) {

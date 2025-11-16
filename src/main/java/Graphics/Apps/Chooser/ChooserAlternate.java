@@ -4,7 +4,6 @@ package Graphics.Apps.Chooser;
 import CustomExceptions.IncorrectFile;
 import CustomExceptions.LogsTypes;
 import Folders.BaseFile;
-import Folders.DivaMegaMixExe;
 import Folders.PvDbFile;
 import Utility.Logs;
 import javafx.stage.FileChooser;
@@ -14,11 +13,13 @@ import java.io.File;
 public class ChooserAlternate {
 
     private static BaseFile chooserBase(String title, FileChooser.ExtensionFilter[] filters) throws IncorrectFile {
+        Logs.out(LogsTypes.INFO, "Opening fileExplorer with title \"" + title + "\"");
         FileChooser chooser = new FileChooser();
         chooser.setTitle(title);
         chooser.getExtensionFilters().addAll(filters);
         File selected = chooser.showOpenDialog(null);
         if (selected == null) throw new IncorrectFile("File not selected");
+        Logs.out(LogsTypes.INFO, "File selected " + selected + " with title \"" + title + "\"");
         return new BaseFile(selected.toString());
     }
 
@@ -37,7 +38,7 @@ public class ChooserAlternate {
                 new FileChooser.ExtensionFilter("MM+", "DivaMegaMix.exe")};
         try {
             BaseFile file = chooserBase("Choose DIVA", filters);
-            if (DivaMegaMixExe.isMegaMixFile(file.getFileName())) return new DivaMegaMixExe(file);
+            if (file.getFileName().equals("DivaMegaMix.exe")) return file;
             Logs.out(LogsTypes.CRITICAL, "Incorrect file");
             return null;
         } catch (IncorrectFile e) {
@@ -61,22 +62,25 @@ public class ChooserAlternate {
     }
 
     public static BaseFile chooseExe(String name) throws IncorrectFile {
+
         FileChooser.ExtensionFilter[] filters = {
                 new FileChooser.ExtensionFilter(".EXE files", "*.exe")};
         return chooserBase(name, filters);
     }
 
-    public static BaseFile AllChooser() throws IncorrectFile {
-        FileChooser.ExtensionFilter[] filters = {
-                new FileChooser.ExtensionFilter(".EXE files", "*.exe"),
-                new FileChooser.ExtensionFilter(".TXT files", "*.txt"),
-                new FileChooser.ExtensionFilter("All files", "*")};
-        BaseFile file = chooserBase("Choose DIVA", filters);
-        if (DivaMegaMixExe.isMegaMixFile(file.getFileName())) return new DivaMegaMixExe(file);
-        if (PvDbFile.isPvDb(file.getFileName())) return new PvDbFile(file);
-        Logs.out(LogsTypes.CRITICAL, "Incorrect file");
-        return null;
-    }
+//    public static BaseFile AllChooser() throws IncorrectFile {
+//        FileChooser.ExtensionFilter[] filters = {
+//                new FileChooser.ExtensionFilter(".EXE files", "*.exe"),
+//                new FileChooser.ExtensionFilter(".TXT files", "*.txt"),
+//                new FileChooser.ExtensionFilter("All files", "*")};
+//        BaseFile file = chooserBase("Choose DIVA", filters);
+//        if (DivaMegaMixExe.isMegaMixFile(file.getFullPath()))
+//            return new DivaMegaMixExe(file);
+//
+//        if (PvDbFile.isPvDb(file.getFullPath())) return new PvDbFile(file);
+//        Logs.out(LogsTypes.CRITICAL, "Incorrect file");
+//        return null;
+//    }
 
     public static BaseFile chooseXLS() throws IncorrectFile {
         FileChooser.ExtensionFilter[] filters = {

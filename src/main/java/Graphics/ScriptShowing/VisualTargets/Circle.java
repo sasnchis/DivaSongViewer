@@ -1,6 +1,6 @@
 package Graphics.ScriptShowing.VisualTargets;
 
-import Songs.PVScript.Targets.TargetType;
+import Objects.PVScript.Targets.TargetType;
 
 public class Circle extends DivaTarget{
     public Circle(double posX, double posY, double angle, double distance, double amplitude, double frequency) {

@@ -10,7 +10,7 @@ import Graphics.Patterns.Styles;
 import Interfaces.Stylized;
 import CustomExceptions.LogsTypes;
 import Utility.Logs;
-import Resourses.App.ProgramStatus;
+import Settings.ProgramStatus;
 import javafx.application.Platform;
 import javafx.geometry.Insets;
 import javafx.scene.Node;
@@ -29,17 +29,18 @@ import static Graphics.Apps.Main.Components.*;
 public class TopChooser extends AnchorPane implements Stylized, Resizeable {
     private final TopToggleButton modsChoose = new TopToggleButton("Mods");
     private final TopToggleButton songChoose = new TopToggleButton("Songs");
-    private final TopToggleButton pvdbTool = new TopToggleButton("PvDbTool");
+//    private final TopToggleButton pvdbTool = new TopToggleButton("PvDbTool");
     private final ToggleGroup toggleGroup = new ToggleGroup();
     private final TopToggleButton excelChoose = new TopToggleButton("ExcelExport");
     private final TopToggleButton sprDbTool = new TopToggleButton("SprDbTool");
-    private final TopToggleButton scriptViewTool = new TopToggleButton("ScriptView");
-    private final TopToggleButton notifications = new TopToggleButton("Notifications");
+//    private final TopToggleButton scriptViewTool = new TopToggleButton("ScriptView");
+//    private final TopToggleButton notifications = new TopToggleButton("Notifications");
 
 
     public TopChooser() {
         sprDbTool.setOnAction(e -> {
             if (sprDbTool.isSelected()) {
+
                 SprDbApp app = new SprDbApp();
                 app.start(new Stage());
                 app.addExitEvent(we -> {
@@ -48,18 +49,18 @@ public class TopChooser extends AnchorPane implements Stylized, Resizeable {
             }
         });
 
-        scriptViewTool.setOnAction(e -> {
-            if (songBase.getSelectedSong() != null)
-                if (scriptViewTool.isSelected()) {
-                    PV_Viewer_Main app = new PV_Viewer_Main();
-                    app.start(new Stage(), songBase.getSelectedSong());
-                    app.addExitEvent(we -> {
-                        scriptViewTool.setSelected(false);
-                    });
-                } else {
-                    PV_Viewer_Main.close();
-                }
-        });
+//        scriptViewTool.setOnAction(e -> {
+//            if (songBase.getSelectedSong() != null)
+//                if (scriptViewTool.isSelected()) {
+//                    PV_Viewer_Main app = new PV_Viewer_Main();
+//                    app.start(new Stage(), songBase.getSelectedSong());
+//                    app.addExitEvent(we -> {
+//                        scriptViewTool.setSelected(false);
+//                    });
+//                } else {
+//                    PV_Viewer_Main.close();
+//                }
+//        });
 
         excelChoose.setOnAction(e -> {
             try {
@@ -77,18 +78,26 @@ public class TopChooser extends AnchorPane implements Stylized, Resizeable {
                 ex.printStackTrace();
             }
         });
-
-        toggleGroup.getToggles().setAll(modsChoose, songChoose, pvdbTool);
+        toggleGroup.getToggles().add(modsChoose);
+        toggleGroup.getToggles().add(songChoose);
+//        toggleGroup.getToggles().add(pvdbTool);
         AnchorPane.setLeftAnchor(modsChoose, 5.0);
         AnchorPane.setLeftAnchor(songChoose, 110.0);
-        AnchorPane.setLeftAnchor(pvdbTool, 215.0);
+//        AnchorPane.setLeftAnchor(pvdbTool, 215.0);
         AnchorPane.setLeftAnchor(excelChoose, 320.0);
         AnchorPane.setLeftAnchor(sprDbTool, 425.0);
-        AnchorPane.setLeftAnchor(scriptViewTool, 530.0);
+//        AnchorPane.setLeftAnchor(scriptViewTool, 530.0);
 
-        AnchorPane.setRightAnchor(notifications, 5.0);
+//        AnchorPane.setRightAnchor(notifications, 5.0);
 
-        getChildren().setAll(modsChoose, songChoose, excelChoose, pvdbTool, sprDbTool, scriptViewTool, notifications);
+        getChildren().add(modsChoose);
+        getChildren().add(songChoose);
+        getChildren().add(excelChoose);
+//        getChildren().add(pvdbTool);
+        getChildren().add(sprDbTool);
+//        getChildren().add(scriptViewTool);
+//        getChildren().add(notifications);
+
 
         setStyle();
 
@@ -122,9 +131,10 @@ public class TopChooser extends AnchorPane implements Stylized, Resizeable {
         } else if (newToggled == songChoose) {
             songBase.select();
             base = songBase;
-        } else if (newToggled == pvdbTool) {
-
         }
+//        else if (newToggled == pvdbTool) {
+//
+//        }
         Components.setRoot();
         UI_Base.resize(UI_Base.baseStage.getWidth(), UI_Base.baseStage.getHeight());
         AnchorPane.setTopAnchor(base, 65.0);

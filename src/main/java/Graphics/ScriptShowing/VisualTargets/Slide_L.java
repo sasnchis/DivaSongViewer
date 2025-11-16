@@ -1,6 +1,6 @@
 package Graphics.ScriptShowing.VisualTargets;
 
-import Songs.PVScript.Targets.TargetType;
+import Objects.PVScript.Targets.TargetType;
 
 
 public class Slide_L extends DivaTarget {

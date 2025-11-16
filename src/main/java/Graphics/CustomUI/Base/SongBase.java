@@ -3,13 +3,13 @@ package Graphics.CustomUI.Base;
 import Graphics.CustomUI.SongShowing.SongTableView;
 import Interfaces.Resizeable;
 import Interfaces.Selectable;
-import Graphics.Patterns.Styles;
 import Interfaces.Stylized;
 import CustomExceptions.LogsTypes;
 import CustomExceptions.SongIdNotFound;
-import Songs.SongLogic.SongLogic;
-import Songs.Songs;
-import Songs.SongLogic.SongsInformation.DivaFind;
+import Objects.PVDB.DiffList;
+import Objects.Songs.SongLogic.SongLogic;
+import Objects.Songs.Songs;
+import Objects.Songs.SongLogic.SongsInformation.DivaFind;
 import Utility.Logs;
 import Resourses.App.Globals;
 import javafx.collections.FXCollections;
@@ -18,11 +18,17 @@ import javafx.scene.control.ComboBox;
 import javafx.scene.control.TextField;
 import javafx.scene.layout.AnchorPane;
 
+import java.util.ArrayList;
+import java.util.Collection;
+import java.util.stream.Collectors;
+import java.util.stream.Stream;
+
 public class SongBase extends AnchorPane implements Resizeable, Stylized, Selectable  {
     private final static TextField searchSong = new TextField();
     public final static SongTableView songTableView = new SongTableView();
     private final static AnchorPane songInfo = new AnchorPane();
-    private final static ComboBox<DivaFind> whereSearch = new ComboBox<>();
+    private final static ComboBox<DivaFind> searchFilter = new ComboBox<>();
+    private final static ComboBox<DiffList> diffFilter = new ComboBox<>();
 
     public SongBase() {
         searchSong.setPromptText("Search...");
@@ -30,22 +36,35 @@ public class SongBase extends AnchorPane implements Resizeable, Stylized, Select
             loadSongs();
         });
         // How search
-        whereSearch.valueProperty().addListener( (obs, old, newValue) -> {
+        searchFilter.valueProperty().addListener( (obs, old, newValue) -> {
             loadSongs();
         });
-        // selected item
+        // TODO selected item
         songTableView.getSelectionModel().selectedItemProperty().addListener((obs, oldSong, curSong) -> {
 
         });
         ObservableList<DivaFind> listToFind = FXCollections.observableArrayList(DivaFind.values());
-        whereSearch.setItems(listToFind);
-        whereSearch.setValue(DivaFind.SONG_NAME);
+        searchFilter.setItems(listToFind);
+        searchFilter.setValue(DivaFind.SONG_NAME);
+
+        diffFilter.setItems(FXCollections.observableArrayList(DiffList.values()));
+        diffFilter.setValue(DiffList.ALL);
+        diffFilter.valueProperty().addListener( (obs, old, newValue) -> {
+            loadSongs();
+        });
+
         setStyle();
-        this.getChildren().setAll(searchSong, songTableView, songInfo, whereSearch);
+        this.getChildren().setAll(searchSong, songTableView, songInfo, searchFilter, diffFilter);
     }
     public void loadSongs() {
         try {
-            songTableView.load(SongLogic.findSongs(Globals.SONG_LIST, whereSearch.getValue(), searchSong.getText()));
+            Collection<Songs> list = SongLogic.findSongs(Globals.SONG_LIST, searchFilter.getValue(), searchSong.getText());
+            if (list == null) {
+                songTableView.load(null);
+                return;
+            }
+            Stream<Songs> output = list.parallelStream().filter(song -> diffFilter.getValue().filter(song));
+            songTableView.load(output.collect(Collectors.toCollection(ArrayList::new)));
         } catch (SongIdNotFound e) {
             Logs.out(LogsTypes.CRASH, "Can't find song id when find songs, " + getClass());
             throw new RuntimeException(e);
@@ -54,7 +73,7 @@ public class SongBase extends AnchorPane implements Resizeable, Stylized, Select
 
     @Override
     public void select() {
-        this.getChildren().setAll(searchSong, songTableView, songInfo, whereSearch);
+        this.getChildren().setAll(searchSong, songTableView, songInfo, searchFilter, diffFilter);
         loadSongs();
     }
 
@@ -65,11 +84,14 @@ public class SongBase extends AnchorPane implements Resizeable, Stylized, Select
         this.setMaxSize(width, height);
         searchSong.setMinSize(width/5, 25.0);
         searchSong.setMaxSize(width/5, 25.0);
-        whereSearch.setMinSize(150, 25.0);
-        whereSearch.setMaxSize(150, 25.0);
+        searchFilter.setMinSize(150, 25.0);
+        searchFilter.setMaxSize(150, 25.0);
 
-        AnchorPane.setTopAnchor(whereSearch, 0.0);
-        AnchorPane.setLeftAnchor(whereSearch, width/5 + 20);
+        AnchorPane.setTopAnchor(searchFilter, 0.0);
+        AnchorPane.setLeftAnchor(searchFilter, width/5 + 20);
+
+        AnchorPane.setTopAnchor(diffFilter, 0.0);
+        AnchorPane.setLeftAnchor(diffFilter, width/5 + 220);
 
         AnchorPane.setLeftAnchor(searchSong, 5.0);
 
@@ -86,6 +108,6 @@ public class SongBase extends AnchorPane implements Resizeable, Stylized, Select
 
     public void setTextFind(String s, DivaFind find) {
         searchSong.setText(s);
-        whereSearch.setValue(find);
+        searchFilter.setValue(find);
     }
 }

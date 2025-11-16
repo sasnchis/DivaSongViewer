@@ -1,0 +1,25 @@
+#settings_root {
+    -fx-border-color: ghostwhite;
+    -fx-border-width: 1;
+    -fx-border-radius: 3;
+    -fx-background-color: white;
+}
+
+.label {
+    -fx-font-size: 12px;
+    -fx-font-family: Verdana;
+    -fx-text-fill: black;
+}
+
+#text_correct {
+    -fx-font-size: 12px;
+    -fx-font-family: Verdana;
+    -fx-text-fill: black;
+}
+
+#text_incorrect {
+    -fx-font-size: 12px;
+    -fx-font-family: Verdana;
+    -fx-text-fill: #a10000;
+}
+

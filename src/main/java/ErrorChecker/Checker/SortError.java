@@ -2,8 +2,8 @@ package ErrorChecker.Checker;
 
 import CustomExceptions.IncorrectFile;
 import CustomExceptions.LogsTypes;
-import Mods.Mods;
-import Mods.ModsLogic.ModsType;
+import Objects.Mods.Mods;
+import Objects.Mods.ModsLogic.ModsType;
 import Utility.Logs;
 import Utility.ReadersAndWriters.PvDbReader;
 import Resourses.App.Globals;

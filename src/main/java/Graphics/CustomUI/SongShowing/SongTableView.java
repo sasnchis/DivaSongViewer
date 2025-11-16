@@ -1,10 +1,11 @@
 package Graphics.CustomUI.SongShowing;
 
 import Graphics.CustomUI.TableViewUtils.*;
-import Mods.Mods;
-import PVDB.PvDbOtherTypes.Difficulties.Difficulty_3_Level;
-import Songs.Songs;
-import Songs.SongLogic.SongsInformation.SongStatus;
+import Objects.Mods.Mods;
+import Objects.PVDB.PvDbOtherTypes.Difficulties.Difficulty_3_Level;
+import Objects.Songs.Songs;
+import Objects.Songs.SongLogic.SongsInformation.SongStatus;
+import Settings.ProgramSettings;
 import javafx.scene.control.*;
 
 import java.util.Collection;
@@ -30,37 +31,38 @@ public class SongTableView extends StylizedTableView<Songs> {
     private final static TableColumn<Songs, Double> exexDiff_col = new TableColumn<>(Difficulty_3_Level.EXTRA_EXTREME.getShortName());
 
     public SongTableView() {
+        if (!ProgramSettings.SONGNAME_LANGUAGE.exists()) ProgramSettings.SONGNAME_LANGUAGE.create();
         this.addClipboard();
         // RowFactory
         this.setRowFactory(row -> new TableSongRow());
-        // 1
+        // 1 SONG ID
         songID_col.setCellFactory(cell -> new TableInteger<>());
         songID_col.setCellValueFactory(cellData -> cellData.getValue().songIdProperty());
         songID_col.setMinWidth(35);
         songID_col.setMaxWidth(70);
-        // 2
+        // 2 SONG NAME
         songName_col.setCellValueFactory(cellData -> cellData.getValue().songNameProperty());
-        // 3
+        // 3 SONG STATUS
         songStatus_col.setCellFactory(cell -> new TableSongStatus());
         songStatus_col.setCellValueFactory(cellData -> cellData.getValue().songStatusProperty());
         songStatus_col.setMinWidth(35);
         songStatus_col.setMaxWidth(35);
-        // 4
+        // 4 MOD OWNER
         fromMod_col.setCellFactory(cell -> new TableSongFrom());
         fromMod_col.setCellValueFactory(cellData -> cellData.getValue().modProperty());
-        // 5
+        // 5 EASY DIFF
         easyDiff_col.setCellValueFactory(cellData -> cellData.getValue().easyProperty());
         initSizeForDiffs(easyDiff_col);
-        // 6
+        // 6 NORMAL DIFF
         nrliff_col.setCellValueFactory(cellData -> cellData.getValue().normalProperty());
         initSizeForDiffs(nrliff_col);
-        // 7
+        // 7 HARD DIFF
         hrdDiff_col.setCellValueFactory(cellData -> cellData.getValue().hardProperty());
         initSizeForDiffs(hrdDiff_col);
-        // 8
+        // 8 EXTREME DIFF
         exDiff_col.setCellValueFactory(cellData -> cellData.getValue().extremeProperty());
         initSizeForDiffs(exDiff_col);
-        // 9
+        // 9 EXTRA EXTREME DIFF
         exexDiff_col.setCellValueFactory(celldata -> celldata.getValue().extraExtremeProperty());
         initSizeForDiffs(exexDiff_col);
         //
@@ -112,7 +114,7 @@ public class SongTableView extends StylizedTableView<Songs> {
 
     @Override
     public void load(Collection<Songs> toLoad) {
-        if (toLoad == null || toLoad.isEmpty()) return;
+        if (toLoad == null) return;
         super.load(toLoad);
     }
 }

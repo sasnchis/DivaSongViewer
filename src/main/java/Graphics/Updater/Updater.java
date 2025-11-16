@@ -3,7 +3,7 @@ package Graphics.Updater;
 import CustomExceptions.LogsTypes;
 import Utility.Logs;
 import Resourses.App.Globals;
-import Resourses.App.ProgramStatus;
+import Settings.ProgramStatus;
 
 import static Graphics.CustomUI.Base.ModsBase.modsTableView;
 import static Graphics.CustomUI.Base.SongBase.songTableView;

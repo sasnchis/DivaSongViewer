@@ -1,0 +1,44 @@
+.label {
+    -fx-font-size: 12px;
+    -fx-font-family: Verdana;
+    -fx-text-fill: ghostwhite;
+}
+
+.combo-box-base{
+    -fx-background-color: #737373;
+    -fx-border-color: lightgray;
+    -fx-border-width: 1 1 1 1;
+
+    -fx-font-family: Verdana;
+    -fx-text-fill: ghostwhite;
+    -fx-text-base-color: ghostwhite;
+}
+
+.combo-box-popup .list-view .list-cell:filled:hover
+{
+    -fx-background-color: #bdbdbd;
+    -fx-text-fill: #137a7f;
+}
+
+.combo-box-base:hover
+{
+    -fx-color: -fx-hover-base;
+}
+
+.combo-box-base:showing
+{
+    -fx-color: -fx-pressed-base;
+}
+
+.combo-box-popup .list-view .list-cell
+{
+    -fx-background-color: gray;
+    -fx-text-fill: ghostwhite;
+
+}
+.combo-box-popup .list-view
+{
+    -fx-background-color: #737373;
+    -fx-border-color: lightgray;
+    -fx-border-width: 1 1 1 1;
+}

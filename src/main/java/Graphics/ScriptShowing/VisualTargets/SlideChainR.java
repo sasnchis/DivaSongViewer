@@ -1,7 +1,7 @@
 package Graphics.ScriptShowing.VisualTargets;
 
 import Graphics.ScriptShowing.Util.TargetImages;
-import Songs.PVScript.Targets.TargetType;
+import Objects.PVScript.Targets.TargetType;
 
 public class SlideChainR extends DivaTarget{
     public SlideChainR(double posX, double posY, double angle, double distance, double amplitude, double frequency) {

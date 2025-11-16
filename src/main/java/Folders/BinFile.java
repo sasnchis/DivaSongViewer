@@ -1,7 +1,7 @@
 package Folders;
 
 import CustomExceptions.IncorrectFile;
-import Mods.Mods;
+import Objects.Mods.Mods;
 import SPRDB.SprDbBinToXml;
 
 import java.io.File;

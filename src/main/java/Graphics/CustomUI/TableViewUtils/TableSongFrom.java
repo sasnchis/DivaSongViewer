@@ -1,7 +1,7 @@
 package Graphics.CustomUI.TableViewUtils;
 
-import Mods.Mods;
-import Songs.Songs;
+import Objects.Mods.Mods;
+import Objects.Songs.Songs;
 import javafx.scene.control.TableCell;
 
 public class TableSongFrom extends TableCell<Songs, Mods> {

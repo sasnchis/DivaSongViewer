@@ -1,6 +1,6 @@
 package Graphics.CustomUI.TableViewUtils;
 
-import Songs.Songs;
+import Objects.Songs.Songs;
 import javafx.geometry.Pos;
 import javafx.scene.control.TableCell;
 

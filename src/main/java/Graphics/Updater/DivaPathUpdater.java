@@ -1,14 +1,8 @@
 package Graphics.Updater;
 
-import Graphics.Apps.Chooser.ChooserAlternate;
-import CustomExceptions.IncorrectFile;
 import CustomExceptions.LogsTypes;
-import Graphics.Apps.SettingsApp.SettingsMain;
 import Utility.Logs;
-import Utility.ReadersAndWriters.DivaModLoaderConfig;
-import Resourses.App.Globals;
-import Resourses.App.ProgramStatus;
-import javafx.application.Platform;
+import Settings.ProgramStatus;
 
 
 public class DivaPathUpdater extends Thread {
@@ -26,24 +20,23 @@ public class DivaPathUpdater extends Thread {
     }
 
     public static void initDivaPath() {
-        Platform.runLater(() -> {
-            try {
-                if (!SettingsMain.DivaPath.exists()) {
-                    SettingsMain.DivaPath.write(ChooserAlternate.AllChooser().getFullPath());
-                    if (!SettingsMain.DivaPath.exists()) throw new IncorrectFile("DivaPath not found");
-                }
-                Globals.DML_CONFIG = new DivaModLoaderConfig();
-                ProgramStatus.DIVA_PATH_COMPLETE.set(true);
-            } catch (IncorrectFile e) {
-                initDivaPath();
-            }
-        });
-
+//        Platform.runLater(() -> {
+//            try {
+//                SettingsPaths divaSetting = SettingsPaths.DivaPath;
+//                String path = Settings.getSetting(divaSetting);
+//                if (!divaSetting.checker.check(path)) {
+//                    Settings.setSetting(divaSetting, ChooserAlternate.AllChooser().getFullPath());
+//                    if (!divaSetting.checker.check(path)) {
+//                        throw new IncorrectFile("DivaPath not found");
+//                    }
+//                }
+//
+//                Globals.DML_CONFIG = new DivaModLoaderConfig();
+//                ProgramStatus.DIVA_PATH_COMPLETE.set(true);
+//            } catch (IncorrectFile | NullPointerException e) {
+//                initDivaPath();
+//            }
+//        });
     }
-
-//    private static void updateConfig(ProgramConfig config) throws IOException {
-//        if (config.exists()) config.createConfig();
-//        config.writeDivaPath(DIVA_PATH.getFullPath());
-//    }
 
 }

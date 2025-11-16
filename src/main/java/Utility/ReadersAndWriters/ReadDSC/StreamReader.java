@@ -8,6 +8,7 @@ public class StreamReader {
     protected BufferedInputStream reader;
 
     public StreamReader(File file) throws IOException {
+        if (!file.exists()) throw new FileNotFoundException();
         targetFile = file;
         reader = new BufferedInputStream(new FileInputStream(targetFile));
         stream = new DataInputStream(reader);

@@ -1,6 +1,6 @@
 package Resourses.App;
 
-import Songs.Songs;
+import Objects.Songs.Songs;
 import javafx.collections.FXCollections;
 import javafx.collections.ObservableList;
 

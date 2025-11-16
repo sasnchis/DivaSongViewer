@@ -2,6 +2,7 @@ package Graphics.Apps.SprDbApp;
 
 import ErrorChecker.BackUp;
 import Graphics.CustomUI.Design.MyFonts;
+import Interfaces.Stylized;
 import SPRDB.SprDbBuilder;
 import Resourses.App.Globals;
 import javafx.event.EventHandler;
@@ -16,15 +17,19 @@ import javafx.stage.StageStyle;
 import javafx.stage.WindowEvent;
 import javafx.util.Duration;
 
+import static Settings.ProgramSettings.DATABASE_CONVERTOR;
 
-public class SprDbApp {
+
+public class SprDbApp implements Stylized {
     private final AnchorPane root = new AnchorPane();
 
     private final Button backup = new Button("Backup spr_db.bin");
     private final Button rebuildIDs = new Button("Rebuild IDs");
-    private static final ProgressBar progress = new ProgressBar(0);
+    private static ProgressBar progress = new ProgressBar(0);
 
     public void start(Stage stage) {
+        root.setId("root_spr");
+        progress = new ProgressBar(0);
         backup.setMinSize(150, 25);
         AnchorPane.setTopAnchor(backup, 0.0);
         AnchorPane.setLeftAnchor(backup, 0.0);
@@ -33,28 +38,40 @@ public class SprDbApp {
             BackUp.backupSPRDB(Globals.MOD_LIST);
             setActive();
         });
+
         Tooltip backupTooltip = new Tooltip("Backup all mod_spr_db.bin into\n%DivaPath%\\SongViewerBackups\n(unlocks rebuild)");
-        backup.setTooltip(backupTooltip);
         backupTooltip.setFont(MyFonts.verdanaBasic);
         backupTooltip.setShowDelay(new Duration(1));
 
-        rebuildIDs.setMinSize(150, 25);
-        AnchorPane.setTopAnchor(rebuildIDs, 0.0);
-        AnchorPane.setRightAnchor(rebuildIDs,0.0);
-        rebuildIDs.setTextAlignment(TextAlignment.CENTER);
         Tooltip tooltipRebuildIDs = new Tooltip("Rebuild all mod_spr_db.bin files with new IDs\n" +
                 "in textures/sprites, uses MurmurHashes\n" +
                 "(same with MikuMikuModel).\n" +
                 "Only avoids ID conflicts, if any mod have different \n" +
                 "icon in spr_sel_pvtmb icon can be rewrited");
-        rebuildIDs.setTooltip(tooltipRebuildIDs);
+
         tooltipRebuildIDs.setShowDelay(new Duration(1));
         tooltipRebuildIDs.setFont(MyFonts.verdanaBasic);
+
+        Tooltip tooltipNotInit = new Tooltip("Path for DatabaseConvertor not exists. Go to settings and select app.");
+        tooltipNotInit.setShowDelay(new Duration(1));
+        tooltipNotInit.setFont(MyFonts.verdanaBasic);
+
+        rebuildIDs.setMinSize(150, 25);
+        AnchorPane.setTopAnchor(rebuildIDs, 0.0);
+        AnchorPane.setRightAnchor(rebuildIDs,0.0);
+        rebuildIDs.setTextAlignment(TextAlignment.CENTER);
         rebuildIDs.setDisable(true);
 
         progress.setMinSize(300, 25);
         AnchorPane.setBottomAnchor(progress, 0.0);
 
+        if (!DATABASE_CONVERTOR.exists()) {
+            backup.setDisable(true);
+            progress.setTooltip(tooltipNotInit);
+        } else {
+            rebuildIDs.setTooltip(tooltipRebuildIDs);
+            backup.setTooltip(backupTooltip);
+        }
 
         root.getChildren().setAll(backup, rebuildIDs, progress);
         Scene scene = new Scene(root);
@@ -67,6 +84,13 @@ public class SprDbApp {
         stage.initStyle(StageStyle.UTILITY);
 
         stage.show();
+        setStyle();
+    }
+
+    @Override
+    public void set(String pathToCss) {
+        root.getStylesheets().clear();
+        root.getStylesheets().setAll(pathToCss);
     }
 
     public void addExitEvent(EventHandler<WindowEvent> e) {

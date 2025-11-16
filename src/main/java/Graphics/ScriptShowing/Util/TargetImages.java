@@ -2,7 +2,7 @@ package Graphics.ScriptShowing.Util;
 
 import CustomExceptions.LogsTypes;
 import Utility.Logs;
-import Songs.PVScript.Targets.TargetType;
+import Objects.PVScript.Targets.TargetType;
 import javafx.scene.image.Image;
 
 import java.net.URL;

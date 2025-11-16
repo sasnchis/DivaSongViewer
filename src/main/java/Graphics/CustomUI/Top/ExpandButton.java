@@ -12,7 +12,7 @@ import javafx.scene.layout.AnchorPane;
 import static Graphics.Apps.Main.UI_Base.SCREEN_BOUNDS;
 
 public class ExpandButton extends AnchorPane implements Stylized {
-    private static boolean expanded = false;
+    private boolean expanded = false;
     private boolean before = false;
     private double[] oldScene;
 
@@ -74,7 +74,7 @@ public class ExpandButton extends AnchorPane implements Stylized {
         return canvas;
     }
 
-    public static boolean isExpanded() {
+    public boolean isExpanded() {
         return expanded;
     }
 }

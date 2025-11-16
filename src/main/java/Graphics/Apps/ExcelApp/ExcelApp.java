@@ -1,18 +1,19 @@
 package Graphics.Apps.ExcelApp;
 
-import Graphics.Apps.Chooser.ChooserAlternate;
-import Graphics.Apps.Main.Components;
-import Mods.ModsExcel;
-import Mods.ModsSheet;
-import Songs.SongExcel;
-import Songs.SongSheet;
 import CustomExceptions.IncorrectFile;
 import CustomExceptions.LogsTypes;
-import Mods.Mods;
-import Songs.SongLogic.SongLogic;
-import Songs.Songs;
-import Utility.Logs;
+import Graphics.Apps.Chooser.ChooserAlternate;
+import Graphics.Apps.Main.Components;
+import Interfaces.Stylized;
+import Objects.Mods.Mods;
+import Objects.Mods.ModsExcel;
+import Objects.Mods.ModsSheet;
 import Resourses.App.Globals;
+import Objects.Songs.SongExcel;
+import Objects.Songs.SongLogic.SongLogic;
+import Objects.Songs.SongSheet;
+import Objects.Songs.Songs;
+import Utility.Logs;
 import javafx.event.EventHandler;
 import javafx.scene.Scene;
 import javafx.scene.control.Button;
@@ -28,7 +29,7 @@ import java.io.FileOutputStream;
 import java.util.ArrayList;
 import java.util.HashMap;
 
-public class ExcelApp {
+public class ExcelApp implements Stylized {
     private static Stage stage;
     private final AnchorPane root = new AnchorPane();
     private final Scene scene = new Scene(root);
@@ -44,6 +45,7 @@ public class ExcelApp {
         ExcelApp.stage = stage;
         stage.setScene(scene);
         stage.setTitle("ExcelApp");
+        root.setId("root_excel");
         stage.initStyle(StageStyle.UTILITY);
         stage.setResizable(false);
         stage.setWidth(400);
@@ -81,6 +83,7 @@ public class ExcelApp {
         exportButton.setOnAction(e -> exportExcel());
         root.getChildren().addAll(exportButton, modsExport, songExport, selectedMods);
         stage.show();
+        setStyle();
     }
 
     private File selectOutput() {
@@ -89,6 +92,12 @@ public class ExcelApp {
         } catch (IncorrectFile e) {
             return null;
         }
+    }
+
+    @Override
+    public void set(String pathToCss) {
+        scene.getStylesheets().clear();
+        scene.getStylesheets().setAll(pathToCss);
     }
 
     private void initModsCheckboxes() {
@@ -209,4 +218,6 @@ public class ExcelApp {
         if (stage != null)
             stage.close();
     }
+
+
 }

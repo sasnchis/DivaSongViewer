@@ -1,15 +1,18 @@
 package Graphics.Apps.PV_Viewer;
 
 import CustomExceptions.NoDifficulties;
-import Graphics.Apps.Main.Components;
-import Graphics.CustomUI.Design.MyBackgrounds;
+import CustomExceptions.ScriptNotParsed;
 import Graphics.CustomUI.TimeSlider;
 import Graphics.CustomUI.Top.TopMenu;
 import Graphics.ScriptShowing.VisualTargets.DivaTarget;
-import PVDB.PvDbOtherTypes.Difficulties.Difficulty_3_Level;
-import Songs.Songs;
-import Songs.PVScript.PVScriptDecriptor.PVScript;
-import Songs.PVScript.Targets.*;
+import Objects.PVDB.PvDbOtherTypes.Difficulties.Difficulty_3_Level;
+import Objects.PVDB.PvDbOtherTypes.Lyric.Lyric;
+import Objects.PVDB.PvDbUnit;
+import Objects.PVScript.PVScriptDecriptor.PVCommand;
+import Resourses.App.Language;
+import Objects.Songs.Songs;
+import Objects.PVScript.PVScriptDecriptor.PVScript;
+import Objects.PVScript.Targets.*;
 import javafx.application.Platform;
 import javafx.beans.value.ChangeListener;
 import javafx.collections.FXCollections;
@@ -17,6 +20,7 @@ import javafx.scene.Node;
 import javafx.scene.canvas.Canvas;
 import javafx.scene.canvas.GraphicsContext;
 import javafx.scene.control.ComboBox;
+import javafx.scene.control.Label;
 import javafx.scene.input.KeyCode;
 import javafx.scene.input.KeyEvent;
 import javafx.scene.layout.AnchorPane;
@@ -35,11 +39,13 @@ public class ScriptBase extends AnchorPane {
     private ScriptThreads scriptThreads;
 
     private final Songs song;
+    private Lyric lyrics;
 
     private final AnchorPane field;
     private final Canvas baseTargets;
     protected final GraphicsContext gcBase;
     protected final TimeSlider timeSlider;
+    protected final Label lyricsShow;
 
     private boolean forward = false;
     private boolean backward = false;
@@ -50,9 +56,16 @@ public class ScriptBase extends AnchorPane {
 
     public ScriptBase(Songs song) {
         this.song = song;
-
+        // FIELD
         field = new AnchorPane();
+        AnchorPane.setTopAnchor(field, 40.0);
+        // GRID
         this.grid = new Grid(sizeX * 7 / 8, sizeY * 7 / 8);
+        grid.setOpacity(0.6);
+        AnchorPane.setLeftAnchor(grid, sizeX / 16);
+        grid.setScaleX(1);
+        grid.setScaleY(0.8);
+        // TIME SLIDER
         timeSlider = new TimeSlider();
         timeSlider.setSize(400, 40);
         timeSlider.onChange((obs, old, newValue) -> {
@@ -60,22 +73,28 @@ public class ScriptBase extends AnchorPane {
         });
         AnchorPane.setRightAnchor(timeSlider, 40.0);
         AnchorPane.setTopAnchor(timeSlider, -7.5);
+        // Targets
         baseTargets = new Canvas();
         baseTargets.setWidth(sizeX);
         baseTargets.setHeight(sizeY - 40);
         gcBase = baseTargets.getGraphicsContext2D();
-        grid.setOpacity(0.6);
-        AnchorPane.setLeftAnchor(grid, sizeX / 16);
-        grid.setScaleX(1);
-        grid.setScaleY(0.8);
+
+        // DiffChoice
         AnchorPane.setLeftAnchor(diffChoose, 100.0);
-        this.setBackground(MyBackgrounds.backGray);
-        field.setBackground(MyBackgrounds.backWhite);
-        this.getChildren().setAll(settings, field, diffChoose, timeSlider);
-        AnchorPane.setTopAnchor(field, 40.0);
+//        this.setBackground(MyBackgrounds.backGray);
+//        field.setBackground(MyBackgrounds.backWhite);
+
+
+        // Lyrics
+        lyricsShow = new Label("Lyrics: ");
+        AnchorPane.setBottomAnchor(lyricsShow, 2.0);
+        AnchorPane.setLeftAnchor(lyricsShow, 10.0);
+        // Script Threads
         scriptThreads = new ScriptThreads(this);
         setDiffChoose();
 
+        // Set nodes
+        this.getChildren().setAll(settings, field, diffChoose, timeSlider, lyricsShow);
         for (Node node : getChildren()) {
             //
             node.addEventHandler(KeyEvent.KEY_PRESSED, ke -> {
@@ -121,11 +140,18 @@ public class ScriptBase extends AnchorPane {
             PVScript script = song.getScripts().get(diffChoose.getValue());
             script.parse();
             scriptThreads.setTargetList(script.toTargets());
+            try {
+                lyrics = song.getLyrics();
+            } catch (Exception e) { e.printStackTrace(); }
             scriptThreads.setEnd(script.getLastTime());
+            scriptThreads.setScriptTimings(script.getPVTimingsList());
             timeSlider.setEnd(script.getLastTime());
             scriptThreads.start();
-        } catch (IOException e) {
+        } catch (IOException | NullPointerException e) {
+//            e.printStackTrace();
 //            throw new RuntimeException(e);
+        } catch (ScriptNotParsed e) {
+            e.printStackTrace();
         }
     }
 
@@ -223,6 +249,17 @@ public class ScriptBase extends AnchorPane {
     public void setTimeSlider(long time) {
         Platform.runLater(() -> {
             timeSlider.setTime(time);
+        });
+    }
+
+    public void setLyrics(PVCommand command) {
+        Platform.runLater(() -> {
+            try {
+                PvDbUnit unit = lyrics.getUnitPosLang((int)command.param[0], Language.English);
+                lyricsShow.setText("Lyrics: "+unit.getText());
+            } catch (NullPointerException e) {
+                lyricsShow.setText("Lyrics: ");
+            }
         });
     }
 }

@@ -4,8 +4,8 @@ package Graphics.CustomUI.TableViewUtils;
 import Graphics.CustomUI.Canvas.CrossIcon;
 import Graphics.CustomUI.Canvas.HideIcon;
 import Graphics.CustomUI.Canvas.TickIcon;
-import Songs.Songs;
-import Songs.SongLogic.SongsInformation.SongStatus;
+import Objects.Songs.Songs;
+import Objects.Songs.SongLogic.SongsInformation.SongStatus;
 import javafx.geometry.Pos;
 import javafx.scene.control.TableCell;
 

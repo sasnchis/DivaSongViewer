@@ -1,8 +1,8 @@
 package Graphics.ScriptShowing.VisualTargets;
 
 import Graphics.ScriptShowing.Util.TargetImages;
-import Songs.PVScript.Targets.Target;
-import Songs.PVScript.Targets.TargetType;
+import Objects.PVScript.Targets.Target;
+import Objects.PVScript.Targets.TargetType;
 import javafx.scene.canvas.GraphicsContext;
 import javafx.scene.image.Image;
 import javafx.scene.layout.AnchorPane;

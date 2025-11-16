@@ -1,7 +1,7 @@
 package Graphics.CustomUI.TableViewUtils;
 
 
-import Mods.Mods;
+import Objects.Mods.Mods;
 import javafx.scene.control.TableCell;
 
 import java.text.SimpleDateFormat;

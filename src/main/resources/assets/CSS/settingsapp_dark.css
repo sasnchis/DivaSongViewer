@@ -1,0 +1,17 @@
+#setting_app_root {
+    -fx-background-color: gray;
+}
+
+.button {
+    -fx-background-color: gray;
+    -fx-border-width: 2;
+    -fx-border-radius: 10;
+    -fx-border-color: ghostwhite;
+    -fx-text-fill: ghostwhite;
+}
+.button:hover {
+    -fx-background-color: lightgray;
+}
+.button:pressed {
+    -fx-background-color: lightblue;
+}

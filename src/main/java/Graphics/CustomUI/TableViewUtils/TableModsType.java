@@ -1,7 +1,7 @@
 package Graphics.CustomUI.TableViewUtils;
 
-import Mods.Mods;
-import Mods.ModsLogic.ModsType;
+import Objects.Mods.Mods;
+import Objects.Mods.ModsLogic.ModsType;
 import javafx.scene.control.TableCell;
 
 import java.util.Set;

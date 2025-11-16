@@ -1,14 +1,17 @@
 package Graphics.CustomUI.ModsShowing;
 
+import DivaModManagerJSON.DMM_Mod;
 import Graphics.CustomUI.TableViewUtils.*;
 import CustomExceptions.LogsTypes;
-import Mods.Mods;
-import Mods.ModsLogic.ModsType;
+import Objects.Mods.Mods;
+import Objects.Mods.ModsLogic.ModsType;
+import Resourses.App.Globals;
 import Utility.Logs;
-import Resourses.App.ProgramStatus;
+import Settings.ProgramStatus;
 import javafx.scene.control.SelectionMode;
 import javafx.scene.control.TableColumn;
 
+import java.util.ArrayList;
 import java.util.Set;
 
 public class ModsTableView extends StylizedTableView<Mods> {
@@ -25,16 +28,28 @@ public class ModsTableView extends StylizedTableView<Mods> {
     // 6 - mod folder size kB/MB/GB
     private static final TableColumn<Mods, Long> fileSize = new TableColumn<>("Size");
 
+    private static String curPriority = modsName.getText();
+
     public ModsTableView() {
         this.addClipboard();
         Logs.out(LogsTypes.INFO, "Loading ModsTable...");
         this.setRowFactory(row -> new TableModsRow());
         this.getSelectionModel().setSelectionMode(SelectionMode.MULTIPLE);
         // Init status
-        checkBoxColumn.setCellFactory(cell -> new TableCheckbox<>());
+        checkBoxColumn.setCellFactory(cell -> new TableCheckbox<>() {
+            @Override
+            public void action() {
+                getCheckBox().setOnAction(e -> {
+                    Mods mod = getBean();
+                    mod.getConfigWriter().changeStatus(getCheckBox().isSelected());
+                    updateLoadOrder();
+                });
+            }
+        });
         checkBoxColumn.setCellValueFactory(cellData -> cellData.getValue().booleanEnabledProperty());
         checkBoxColumn.setMinWidth(60);
         checkBoxColumn.setMaxWidth(60);
+
         // Init modsName
         modsName.setCellValueFactory(cellData -> cellData.getValue().stringNameProperty());
         // Init ModTypes
@@ -67,8 +82,17 @@ public class ModsTableView extends StylizedTableView<Mods> {
         widthProperty().addListener((observableValue, number, t1) -> {
             resizeColumns();
         });
+
+        setOnSort( e ->  {
+            if (!getSortOrder().isEmpty())
+                curPriority = getSortOrder().get(0).getText() + " " + getSortOrder().get(0).getSortType();
+        });
         // ContextMenu
         Logs.out(LogsTypes.INFO, "Loading ModsTable complete.");
+    }
+
+    public static String getCurPriority() {
+        return curPriority;
     }
 
     private void setResizePolice(TableColumn<Mods, ?> anyCol) {
@@ -117,5 +141,32 @@ public class ModsTableView extends StylizedTableView<Mods> {
             col.setSortable(sortable);
         }
     }
+
+    public void updateLoadOrder() {
+        Logs.out(LogsTypes.INFO, "Writing DML load order.");
+        try {
+
+            ArrayList<Mods> toWrite = new ArrayList<>();
+            for (DMM_Mod DMMmod : Globals.DIVA_MOD_MANAGER.getParsed().getCurrentConfig().getCurrentLoadout().getMods()) {
+                Mods mod = Mods.getMod(Globals.MOD_LIST, DMMmod.getName());
+                DMMmod.setEnabled(mod.getConfig().getStatus());
+                if (checkBoxColumn.getCellData(mod)) {
+                    toWrite.add(mod);
+                }
+            }
+            System.out.println(toWrite);
+//            Globals.DML_CONFIG.setNewLoadOrder(toWrite);
+
+//            for (int i = 0; i < getItems().size(); i++) {
+//                if (checkBoxColumn.getCellData(getItems().get(i)))
+//                    getItems().get(i).setPriority(i);
+//            }
+        } catch (Exception e) {
+            e.printStackTrace();
+            Logs.out(LogsTypes.CRITICAL, "Can't write load order " + e.getMessage());
+        }
+        Logs.out(LogsTypes.INFO, "End write DML load order.");
+    }
+
 
 }

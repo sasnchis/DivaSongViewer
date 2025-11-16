@@ -28,7 +28,7 @@ public class MyUtilities {
     }
 
     public static String strGetAfterEquals(String str) {
-        if (str.split("=").length >= 2)
+        if (str != null && str.split("=").length >= 2)
             return str.substring(str.indexOf("=")+1).trim();
         else
             return null;
@@ -67,8 +67,8 @@ public class MyUtilities {
         for (int j = 0; (j < first.length()) && (j < second.length()); j++) {
             if (first.charAt(j) == second.charAt(j)) {
             } else if (first.charAt(j) > second.charAt(j)) {
-                return 1; // INCREMENT (RIGHT SORTING FOR PVDB)
-            } else return -1; // DECREMENT (INCORRECT FOR PVDB)
+                return 1; // INCREMENT (RIGHT SORTING FOR Objects.PVDB)
+            } else return -1; // DECREMENT (INCORRECT FOR Objects.PVDB)
         }
         if (first.length() > second.length()) return 1;
         else return -1;

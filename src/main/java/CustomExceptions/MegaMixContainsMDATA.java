@@ -1,7 +1,7 @@
 package CustomExceptions;
 
 import Utility.Logs;
-import Mods.Mods;
+import Objects.Mods.Mods;
 
 public class MegaMixContainsMDATA extends Exception {
     private final Mods mod;

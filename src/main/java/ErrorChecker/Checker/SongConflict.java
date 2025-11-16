@@ -8,13 +8,13 @@ public class SongConflict {
 //        Globals.SONG_LIST.stream().forEach( song -> {
 //            if (song.isConflicted()) {
 //                HashSet<String> names = new HashSet<>();
-//                for (PVDB pvdb : song.getPvDbList()) {
+//                for (Objects.PVDB pvdb : song.getPvDbList()) {
 //                    if (pvdb.getPvDb(DivaInfo.SONG_NAME_EN) != null)
 //                        names.add(pvdb.getPvDb(DivaInfo.SONG_NAME_EN).getText());
 //                    else
 //                        names.add(pvdb.getPvDb(DivaInfo.SONG_NAME_READING).getText());
 //                }
-//                Logs.out(LogsTypes.SONG_CONFLICT, "Mods " + song.getModsList() + " conflicts, at same ID different song names, " + names);
+//                Logs.out(LogsTypes.SONG_CONFLICT, "Objects.Mods " + song.getModsList() + " conflicts, at same ID different song names, " + names);
 //            }
 //        });
 //        Logs.out(LogsTypes.INFO_CHECKER, "End checker");
