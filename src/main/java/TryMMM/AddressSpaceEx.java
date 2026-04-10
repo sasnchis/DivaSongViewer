@@ -1,6 +1,6 @@
 package TryMMM;
 
-import CustomExceptions.ArgumentOutOfRangeException;
+import LogicAndObjects.CustomExceptions.ArgumentOutOfRangeException;
 
 public class AddressSpaceEx {
     public static int getByteSize(AddressSpace addressSpace) throws ArgumentOutOfRangeException {

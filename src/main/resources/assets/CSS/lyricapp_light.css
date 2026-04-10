@@ -1,0 +1,41 @@
+#root {
+    -fx-background-color: ghostwhite;
+    -fx-border-color: gray;
+}
+
+#lyric_box:focused{
+    -fx-background-color: transparent;
+}
+
+#lyric_box:hover {
+    -fx-background-color: lightgray;
+    -fx-border-width: 1;
+    -fx-border-color: lightblue;
+}
+
+#lyric_field.scroll-bar:vertical {
+    -fx-vbar-policy: never;
+}
+#lyric_field.scroll-bar:horizontal {
+    -fx-hbar-policy: never;
+}
+
+#correct_line {
+    -fx-border-color: ghostwhite;
+}
+
+#incorrect_line {
+    -fx-border-color: red;
+}
+
+#lyric_field_empty {
+    -fx-border-color: red;
+    -fx-border-width: 1;
+    -fx-border-radius: 3;
+    -fx-border: gone;
+    -fx-text-fill: red;
+}
+.tooltip {
+    -fx-font-family: "Verdana";
+    -fx-font-size: 12;
+}

@@ -2,7 +2,7 @@
 Currently, you can:
 1. View the list of mods, songs.
 2. Search for a single song by title, author (any songinfo), and by modification name.
-3. Download all (or selected) modifications and songs to them in an .xlsx (Excel) file.
+3. Download all (or selected) modifications and songs to them in an .xlsx (Apps.AppExcel.Excel) file.
 4. Preview the chart (script) of the selected song on any difficulty. 
 5. Open the folder with the modification/open the link in the browser (if available) 
 6. Open the PVDB of a single song or the entire mod via the context menu 

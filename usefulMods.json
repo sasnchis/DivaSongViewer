@@ -1,0 +1,19 @@
+{
+  "mods": {
+    "FutureToneCustomization": {
+      "name": "FutureToneCustomization",
+      "link": "https://divamodarchive.com/post/266",
+      "description": "This mod makes the Customization menu and module sprites use the Visual Setting style chosen in your save file or song select instead of solely using the Mega Mix style."
+    },
+    "ExPatch": {
+      "name": "ExPatch",
+      "link": "https://divamodarchive.com/post/371",
+      "description": "Unlocks Extreme and Extra-Extreme without having to beat the Hard charts first."
+    },
+    "LyricsPatch": {
+      "name": "LyricsPatch",
+      "link": "https://gamebanana.com/mods/414986",
+      "description": "Allows lyrics to be longer than the hardcoded 75 character limit and also implements newlines in Lyrics using \u0027\\n\u0027."
+    }
+  }
+}

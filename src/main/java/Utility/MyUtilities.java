@@ -1,7 +1,9 @@
 package Utility;
 
-import CustomExceptions.LogsTypes;
-import CustomExceptions.YesNoException;
+import LogicAndObjects.CustomExceptions.YesNoException;
+import LogicAndObjects.LogsAndNotifications.LogLevel;
+import LogicAndObjects.LogsAndNotifications.LogType;
+import LogicAndObjects.LogsAndNotifications.LogWorker;
 
 import java.awt.*;
 import java.awt.datatransfer.Clipboard;
@@ -67,8 +69,8 @@ public class MyUtilities {
         for (int j = 0; (j < first.length()) && (j < second.length()); j++) {
             if (first.charAt(j) == second.charAt(j)) {
             } else if (first.charAt(j) > second.charAt(j)) {
-                return 1; // INCREMENT (RIGHT SORTING FOR Objects.PVDB)
-            } else return -1; // DECREMENT (INCORRECT FOR Objects.PVDB)
+                return 1; // INCREMENT (RIGHT SORTING FOR LogicAndObjects.Objects.PVDB)
+            } else return -1; // DECREMENT (INCORRECT FOR LogicAndObjects.Objects.PVDB)
         }
         if (first.length() > second.length()) return 1;
         else return -1;
@@ -79,7 +81,7 @@ public class MyUtilities {
         try {
             path = new File(".").getCanonicalPath();
         } catch (IOException e) {
-            Logs.out(LogsTypes.CRASH, "Can't load runtime path");
+            LogWorker.out(LogLevel.CRASH, LogType.INIT, MyUtilities.class, "Can't load runtime path", e);
         }
         return path;
     }

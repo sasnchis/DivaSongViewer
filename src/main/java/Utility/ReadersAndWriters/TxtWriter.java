@@ -1,7 +1,8 @@
 package Utility.ReadersAndWriters;
 
-import CustomExceptions.LogsTypes;
-import Utility.Logs;
+import LogicAndObjects.LogsAndNotifications.LogLevel;
+import LogicAndObjects.LogsAndNotifications.LogType;
+import LogicAndObjects.LogsAndNotifications.LogWorker;
 
 import java.io.File;
 import java.io.IOException;
@@ -23,25 +24,22 @@ public class TxtWriter {
         this.file = file;
     }
 
-    public void writingToFile(ArrayList<String> input) {
+    public void writingToFile(ArrayList<String> input) throws IOException {
         if (input != null && input.size() > 0) {
-            try {
-                PrintWriter writer = new PrintWriter(file, StandardCharsets.UTF_8);
-                StringBuilder toWrite = new StringBuilder();
-                for (String s : input) {
-                    toWrite.append(s).append("\n");
-                }
-                if ((int) toWrite.charAt(toWrite.length() - 1) == 10)
-                    toWrite.deleteCharAt(toWrite.length() - 1);
-                if (toWrite.toString().isEmpty()) throw new IOException();
-                writer.println(toWrite);
-                writer.flush();
-                writer.close();
-            } catch (Exception e) {
-                e.printStackTrace();
+            PrintWriter writer = new PrintWriter(file, StandardCharsets.UTF_8);
+            StringBuilder toWrite = new StringBuilder();
+            for (String s : input) {
+                toWrite.append(s).append("\n");
             }
+            if ((int) toWrite.charAt(toWrite.length() - 1) == 10)
+                toWrite.deleteCharAt(toWrite.length() - 1);
+            if (toWrite.toString().isEmpty()) throw new IOException();
+            writer.println(toWrite);
+            writer.flush();
+            writer.close();
         }
     }
+
     public void writingToFile(String input) {
         if (!(input != null && input.length() > 0)) return;
         try {
@@ -76,8 +74,7 @@ public class TxtWriter {
             isTemp = true;
             file.deleteOnExit();
         } catch (IOException e) {
-            Logs.out(LogsTypes.CRITICAL, "Can't create file " + e.getMessage());
-            e.printStackTrace();
+            LogWorker.out(LogLevel.CRITICAL, LogType.FILE_IO, getClass(), "Can't create file", e);
         }
     }
 

@@ -1,0 +1,2404 @@
+{
+  "modList": [
+    {
+      "name": "kzhlili Song Pack 1st",
+      "enabled": true,
+      "version": "1.0.8",
+      "lastUpdate": "19.03.2026"
+    },
+    {
+      "name": "kzhlili Song Pack 2nd",
+      "enabled": true,
+      "version": "1.0.6",
+      "lastUpdate": "19.03.2026"
+    },
+    {
+      "name": "kzhlili Song Pack 3rd",
+      "enabled": true,
+      "version": "1.0.2",
+      "lastUpdate": "19.03.2026"
+    },
+    {
+      "name": "kzhlili Song Pack 4th",
+      "enabled": true,
+      "version": "1.0.0",
+      "lastUpdate": "18.03.2026"
+    },
+    {
+      "name": "Witch",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "22.03.2026"
+    },
+    {
+      "name": "Lounge 39",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "22.03.2026"
+    },
+    {
+      "name": "Onneb\u0027s Song Pack",
+      "enabled": true,
+      "version": "3.0",
+      "lastUpdate": "22.01.2026"
+    },
+    {
+      "name": "JKL PPD Chart Pack 2",
+      "enabled": true,
+      "version": "3.6",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "JKL PPD Chart Pack",
+      "enabled": true,
+      "version": "9.2",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Existence",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Setsuna no Chikai [Tonikaku Kawaii S2 OP]",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "MikuMikuRus",
+      "enabled": true,
+      "version": "0.0.1",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "New Treeguy33 Song Pack",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Yoru Song Pack",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Lumi Song Pack",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "DK Koshitantan and Pomp and Circumstance 3DPV and NC chart Port",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "DK Boku Boku NC Port",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Starbeat Song Pack",
+      "enabled": true,
+      "version": "|Config.toml hasn\u0027t version|",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Miracle Girls Festival Chart Pack",
+      "enabled": false,
+      "version": "1.0.2",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Rinissa\u0027s Song Pack",
+      "enabled": true,
+      "version": "4.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "DeltaSongPack",
+      "enabled": false,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "! MegaMixThumbnailManager",
+      "enabled": true,
+      "version": "0.1.3",
+      "lastUpdate": "08.04.2026"
+    },
+    {
+      "name": "2Miku Angel Bikini",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Realistic Physics Overhaul",
+      "enabled": false,
+      "version": "1.3.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Realistic Physics Overhaul SFW",
+      "enabled": true,
+      "version": "1.3.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "RPO Additional Alt. Modules",
+      "enabled": false,
+      "version": "2.0.3",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "1NuButterfly and Luka",
+      "enabled": false,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "1NuLoading screen",
+      "enabled": false,
+      "version": "|Config.toml hasn\u0027t version|",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "1NuLuka",
+      "enabled": false,
+      "version": "|Config.toml hasn\u0027t version|",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "1NuMiku",
+      "enabled": false,
+      "version": "|Config.toml hasn\u0027t version|",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "1NuMiku HoneyWhip2",
+      "enabled": false,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "1NuOther",
+      "enabled": false,
+      "version": "|Config.toml hasn\u0027t version|",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "1NuPseudo-Daruma Ring Module",
+      "enabled": false,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "1NuRin",
+      "enabled": false,
+      "version": "|Config.toml hasn\u0027t version|",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "1NuStrong Wind MOD",
+      "enabled": false,
+      "version": "0.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "1NuTestMiku",
+      "enabled": false,
+      "version": "|Config.toml hasn\u0027t version|",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "1NuVideoChanger",
+      "enabled": false,
+      "version": "1",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "1Nuaccesses",
+      "enabled": false,
+      "version": "|Config.toml hasn\u0027t version|",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "1Nu Rin Future Style - Big Boobs Butt Bounce",
+      "enabled": true,
+      "version": "|Config.toml hasn\u0027t version|",
+      "lastUpdate": "27.02.2026"
+    },
+    {
+      "name": "6ExPatch",
+      "enabled": true,
+      "version": "2.1",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "6Human Graduation Pack",
+      "enabled": false,
+      "version": "1.5",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "7PS4 FT UI",
+      "enabled": false,
+      "version": "1.2",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "9Challenge Time",
+      "enabled": false,
+      "version": "|Config.toml hasn\u0027t version|",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "9CubesLightingMod",
+      "enabled": false,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "9Disable Watermarks",
+      "enabled": true,
+      "version": "1.4.1",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "9DivaNoSpy",
+      "enabled": true,
+      "version": "1.1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "9Future Tone Customization",
+      "enabled": true,
+      "version": "1.2.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "9High Refresh Rate",
+      "enabled": true,
+      "version": "1.4.7",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "9ShareDiva",
+      "enabled": false,
+      "version": "1.1.1",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "9Very Cool",
+      "enabled": true,
+      "version": "|Config.toml hasn\u0027t version|",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "9camera",
+      "enabled": false,
+      "version": "|Config.toml hasn\u0027t version|",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "RussianLyrics",
+      "enabled": false,
+      "version": "1.0.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Hana ni Kaze",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Treeguy33\u0027s Song Pack V2",
+      "enabled": true,
+      "version": "3.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "SSAA Enable",
+      "enabled": false,
+      "version": "1.03",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "DOF",
+      "enabled": false,
+      "version": "1.0.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "CoverPreview",
+      "enabled": false,
+      "version": "1.0.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "JaysModifierPack",
+      "enabled": true,
+      "version": "1.3.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "LyricsPatch",
+      "enabled": true,
+      "version": "1.1.1",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "MacroSets",
+      "enabled": false,
+      "version": "1.0.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "ChartRandomizer",
+      "enabled": true,
+      "version": "1.0.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "AutoPlay",
+      "enabled": true,
+      "version": "2.4.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "F0Grade",
+      "enabled": true,
+      "version": "1.0.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "SharedHitsounds",
+      "enabled": true,
+      "version": "1.0.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "RemoveCalibrationLimit",
+      "enabled": true,
+      "version": "1.0.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Stop PV Motion",
+      "enabled": false,
+      "version": "1.0.3",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Side By Side Desktop Capture VR",
+      "enabled": false,
+      "version": "1.2.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "X UI Loading for MM+",
+      "enabled": false,
+      "version": "1.3",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Diva X Survival Courses",
+      "enabled": false,
+      "version": "v1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "score",
+      "enabled": true,
+      "version": "1.04",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "BetterDivaPractice",
+      "enabled": true,
+      "version": "1.3",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "CustomizationPoses",
+      "enabled": false,
+      "version": "1.0.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "ModifierAPI",
+      "enabled": true,
+      "version": "1.0.2",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Project Hoshikuzu - Song Pack",
+      "enabled": true,
+      "version": "2.2",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "MeltF2ndPatch",
+      "enabled": false,
+      "version": "1.0.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "EdenF2ndPack",
+      "enabled": false,
+      "version": "1.0.3",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "EdenXPack",
+      "enabled": false,
+      "version": "1.0.3",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "EdenProject_Core",
+      "enabled": true,
+      "version": "1.0.0",
+      "lastUpdate": "08.04.2026"
+    },
+    {
+      "name": "EdenBeginnerPack",
+      "enabled": true,
+      "version": "1.0.3",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "EdenCatchyPopPack",
+      "enabled": true,
+      "version": "1.0.3",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "EdenClubMixPack",
+      "enabled": true,
+      "version": "1.0.3",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "EdenCutePack",
+      "enabled": true,
+      "version": "1.0.3",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "EdenDarkPack",
+      "enabled": true,
+      "version": "1.0.3",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "EdenEditPVPack",
+      "enabled": true,
+      "version": "1.0.3",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "EdenHeavyMetalPack",
+      "enabled": true,
+      "version": "1.0.3",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "EdenHighOctanePack",
+      "enabled": true,
+      "version": "1.0.3",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "EdenMasochistPack",
+      "enabled": true,
+      "version": "1.0.3",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "EdenRockPack",
+      "enabled": true,
+      "version": "1.0.3",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "EdenVibesPack",
+      "enabled": true,
+      "version": "1.0.3",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "EdenProject_Module",
+      "enabled": true,
+      "version": "1.3",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "EdenMasochistEditPack",
+      "enabled": true,
+      "version": "1.0.3",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "MissingEditMotionsOPD",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Missing Edit Hand Items",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "22.02.2026"
+    },
+    {
+      "name": "MissingPSPEditStages",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "MissingEditMotions",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "MissingFEditStages",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "8DLC",
+      "enabled": true,
+      "version": "|Config.toml hasn\u0027t version|",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Restore Cut Songs",
+      "enabled": true,
+      "version": "2.4.5",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "!RCS ADP",
+      "enabled": true,
+      "version": "1.0.1",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Additional Modules Pack V2",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Anime Song Pack",
+      "enabled": true,
+      "version": "5.1",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Arcaea Small Songpack",
+      "enabled": true,
+      "version": "1.0.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Atelier Hiro Punk Miku FT",
+      "enabled": true,
+      "version": "|Config.toml hasn\u0027t version|",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "PDX accessories",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Because You\u0027re Here Miku",
+      "enabled": true,
+      "version": "|Config.toml hasn\u0027t version|",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "BetterGhostRule",
+      "enabled": true,
+      "version": "1.0.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Bocchi the Rock! Song Pack",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Bring Back Tie Physics",
+      "enabled": false,
+      "version": "|Config.toml hasn\u0027t version|",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Budz\u0027s Song Pack",
+      "enabled": true,
+      "version": "|Config.toml hasn\u0027t version|",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Cabra\u0027s Song Pack",
+      "enabled": true,
+      "version": "3.1",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Cabra+Eggu Commission Pack",
+      "enabled": true,
+      "version": "3.0.1",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Catch the Wave 16th ANNIVERSARY HATSUNE MIKU Fan Film ver",
+      "enabled": true,
+      "version": "1.1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Cendrillon 10th Anniversary",
+      "enabled": false,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "CtW Module OPD",
+      "enabled": true,
+      "version": "|Config.toml hasn\u0027t version|",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Daily Life Pack",
+      "enabled": true,
+      "version": "2.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Deep Sea Girl Modules",
+      "enabled": true,
+      "version": "|Config.toml hasn\u0027t version|",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Digital Stars 2021",
+      "enabled": true,
+      "version": "|Config.toml hasn\u0027t version|",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Doatz Song Packtch",
+      "enabled": true,
+      "version": "Definitive Edition Beta",
+      "lastUpdate": "27.02.2026"
+    },
+    {
+      "name": "Doatz Song Pack",
+      "enabled": true,
+      "version": "version 8.1",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Doatz Vanilla EXEX pack",
+      "enabled": false,
+      "version": "Version 1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "EditEffect",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Eggu\u0027s Dozen",
+      "enabled": true,
+      "version": "2.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "EgguTasteGood Song Pack",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Future Style(Girls)",
+      "enabled": true,
+      "version": "1.0.1",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "GN Song Pack 2",
+      "enabled": true,
+      "version": "v1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "GalGame Song Pack",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Hardstyle Song Pack",
+      "enabled": true,
+      "version": "1.4",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "HatsunyanMiku Chart Pack",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Hiki8man song pack",
+      "enabled": true,
+      "version": "1.2.5fix",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Holiday\u0027s Song Pack",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Hyperbole Song Pack",
+      "enabled": true,
+      "version": "5.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Hyperbole Song Pack 2",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Idealnt Song Pack",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "JKL PPD Chart Pack 3",
+      "enabled": true,
+      "version": "2.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "JP PPD Song Pack1",
+      "enabled": true,
+      "version": "2.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "JP PPD Song Pack2",
+      "enabled": true,
+      "version": "2.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "JP PPD Song Pack3",
+      "enabled": true,
+      "version": "2.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "JP PPD Song Pack4",
+      "enabled": true,
+      "version": "2.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "JP PPD Song Pack5",
+      "enabled": true,
+      "version": "2.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "JP PPD Song Pack6",
+      "enabled": true,
+      "version": "2.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "JP PPD Song Pack7",
+      "enabled": true,
+      "version": "2.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "JP PPD Song Pack8",
+      "enabled": true,
+      "version": "1.1",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "JP PPD Song Pack9",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "JP PPD Song Pack10",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Jason Song Pack",
+      "enabled": true,
+      "version": "3.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "JitterGlitch Chart Pack",
+      "enabled": true,
+      "version": "2.0.3",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "LaDD233 Song Pack",
+      "enabled": true,
+      "version": "1.0.1",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "LaDD233 Song Pack 2",
+      "enabled": true,
+      "version": "2.0.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "LaDD233 Song Pack 3",
+      "enabled": true,
+      "version": "1.0.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Lopo\u0027s Song Pack 1",
+      "enabled": true,
+      "version": "|Config.toml hasn\u0027t version|",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Love Philosophia",
+      "enabled": false,
+      "version": "1.3",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "MAET+",
+      "enabled": false,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "MISAKI TouHou Song Pack",
+      "enabled": true,
+      "version": "1.15fix",
+      "lastUpdate": "25.01.2026"
+    },
+    {
+      "name": "MIXEDITION",
+      "enabled": false,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Megpoid the Music# Song Pack",
+      "enabled": true,
+      "version": "1.0.1",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Melty Land Nightmare",
+      "enabled": true,
+      "version": "1.2",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Miku Symphony Module Pack",
+      "enabled": true,
+      "version": "3.3.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Miku sings SEGA",
+      "enabled": false,
+      "version": "2.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Mix Edition edit pvs v2",
+      "enabled": true,
+      "version": "|Config.toml hasn\u0027t version|",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "ModulePack",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "MyChartTest",
+      "enabled": false,
+      "version": "1.0.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Nemmie Song Pack",
+      "enabled": true,
+      "version": "3.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Netaminity Theater[666]",
+      "enabled": true,
+      "version": "1.02",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "New EXTRA Extreme Charts (DLC)",
+      "enabled": true,
+      "version": "1.1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Nitori\u0027s Song Pack",
+      "enabled": true,
+      "version": "2.7",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "OTO SongPack",
+      "enabled": true,
+      "version": "|Config.toml hasn\u0027t version|",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "PM\u0027s Song Pack Part 2",
+      "enabled": true,
+      "version": "1.2.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "PM\u0027s exex pack",
+      "enabled": true,
+      "version": "1.1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "PM\u0027s song pack",
+      "enabled": true,
+      "version": "1.2.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Paobfly Song Pack",
+      "enabled": true,
+      "version": "2.4",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Pikota song pack",
+      "enabled": false,
+      "version": "3.3",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Project Megpoid Module Pack",
+      "enabled": true,
+      "version": "1.0.1",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Rachel\u0027s Commission Pack",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "ReEDIT DIVA",
+      "enabled": false,
+      "version": "1.1",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Remove T-Shirts",
+      "enabled": true,
+      "version": "1.0.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Restore Arcade Songs",
+      "enabled": true,
+      "version": "1.0.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Restore the flame effect of Tengaku",
+      "enabled": true,
+      "version": "1.0.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Shrimpku",
+      "enabled": true,
+      "version": "|Config.toml hasn\u0027t version|",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Shukusei!! Loli Kami Requiem",
+      "enabled": true,
+      "version": "1",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Sirius",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Skywind Song Pak",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "SnakeMemeMod",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Systematic Love Miku",
+      "enabled": true,
+      "version": "|Config.toml hasn\u0027t version|",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "TestMod",
+      "enabled": false,
+      "version": "1.0.0",
+      "lastUpdate": "08.03.2026"
+    },
+    {
+      "name": "Tezmix song pack",
+      "enabled": true,
+      "version": "3.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Toftench Song Pack",
+      "enabled": true,
+      "version": "2.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Touhou project Song Pack",
+      "enabled": true,
+      "version": "1.5",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Traff01s song pack",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Vocametal Song Pack",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Wario Variety Pack",
+      "enabled": true,
+      "version": "2.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "White Dress Rin",
+      "enabled": true,
+      "version": "1.0.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Wiggletums Challenge",
+      "enabled": true,
+      "version": "|Config.toml hasn\u0027t version|",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "X Song Pack",
+      "enabled": true,
+      "version": "1.21",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "XHD Module Pack",
+      "enabled": false,
+      "version": "2.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "YOASOBI Song Pack",
+      "enabled": true,
+      "version": "2.2",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Yandere_Song_Pack",
+      "enabled": true,
+      "version": "0.1",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "YoruStar Song Pack",
+      "enabled": true,
+      "version": "5.5",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Zolotaya Chasha",
+      "enabled": true,
+      "version": "1.0.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "alocin PPD Song Pack version 1_2",
+      "enabled": true,
+      "version": "2.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "gudetama song pack",
+      "enabled": true,
+      "version": "1.0.2",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "koolpartypack",
+      "enabled": true,
+      "version": "2.1",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "lavverso Song Pack",
+      "enabled": true,
+      "version": "7.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "sach fun pack of fun",
+      "enabled": true,
+      "version": "1.3",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "sekko song pack",
+      "enabled": true,
+      "version": "3.6",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "zombzach\u0027s song pack",
+      "enabled": true,
+      "version": "8.0",
+      "lastUpdate": "23.02.2026"
+    },
+    {
+      "name": "The Legendary Idol Gamer Maid",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "MVFU Reloaded",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Magical Mirai 2016 Miku",
+      "enabled": true,
+      "version": "1.0.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Elf Ear Accessories",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "TheMiddleFinger",
+      "enabled": false,
+      "version": "1.1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Shooting Star",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Separate",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Restore F Camera Angels",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "sasnchis Pack",
+      "enabled": false,
+      "version": "1.0.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Utsu-P Pack",
+      "enabled": false,
+      "version": "1.0.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Ai no Uta in Magical Mirai 2019",
+      "enabled": true,
+      "version": "1.0.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Hatsune Miku IF",
+      "enabled": true,
+      "version": "|Config.toml hasn\u0027t version|",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Racing Miku 2024 Ver",
+      "enabled": true,
+      "version": "|Config.toml hasn\u0027t version|",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Less Intrusive Hit Effects",
+      "enabled": true,
+      "version": "1",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "CtW No-Toon Shader",
+      "enabled": true,
+      "version": "1.03",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Vocaloid Vacation Pack",
+      "enabled": true,
+      "version": "|Config.toml hasn\u0027t version|",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "POP IN 2",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Magical Mirai 2019 Miku",
+      "enabled": true,
+      "version": "|Config.toml hasn\u0027t version|",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Antenna 39",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "PerfectRun",
+      "enabled": false,
+      "version": "1.0.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Clover Club Mirai",
+      "enabled": true,
+      "version": "|Config.toml hasn\u0027t version|",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Palmtree Party Pack",
+      "enabled": true,
+      "version": "4.0.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Meiko-Style Phantom Thief",
+      "enabled": true,
+      "version": "|Config.toml hasn\u0027t version|",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Dystoria\u0027s Song Pack",
+      "enabled": true,
+      "version": "7",
+      "lastUpdate": "04.03.2026"
+    },
+    {
+      "name": "IdolMaster Modules (Miku - FT Shader)",
+      "enabled": true,
+      "version": "|Config.toml hasn\u0027t version|",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Tezmix song pack #2",
+      "enabled": true,
+      "version": "0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Cha Song Pack 01",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "BiCute Bunny Miku",
+      "enabled": true,
+      "version": "|Config.toml hasn\u0027t version|",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "sekkor song pack 2",
+      "enabled": true,
+      "version": "3.5",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Fumbletown Favorites",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Let\u0027s Get Technical",
+      "enabled": false,
+      "version": "1.2.1",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Aqours Song Pack",
+      "enabled": true,
+      "version": "1.1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "White Dress Luka FT",
+      "enabled": true,
+      "version": "|Config.toml hasn\u0027t version|",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "YYB10thMiku",
+      "enabled": true,
+      "version": "|Config.toml hasn\u0027t version|",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Megurine Luka Append",
+      "enabled": true,
+      "version": "|Config.toml hasn\u0027t version|",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Lopo\u0027s Song Pack 2A",
+      "enabled": true,
+      "version": "1.3.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Confessions of a Rotten Girl",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Shaka-Shaka Miku",
+      "enabled": true,
+      "version": "1.3",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "D-GEN Song Pack",
+      "enabled": true,
+      "version": "3.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Ani!i\u0027s Mod Pack",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Human Graduation Pack 2",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "MM25",
+      "enabled": true,
+      "version": "|Config.toml hasn\u0027t version|",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Xamemey\u0027s Edit Ports",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "25.01.2026"
+    },
+    {
+      "name": "Story of Hope",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "NiStory Song Pack",
+      "enabled": true,
+      "version": "1",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Bass Slut PRIVATEYORU",
+      "enabled": false,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Fubuki and Friends",
+      "enabled": true,
+      "version": "6.1",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Fubuki F2nd",
+      "enabled": true,
+      "version": "4.5",
+      "lastUpdate": "04.03.2026"
+    },
+    {
+      "name": "Fubuki 3rd Strike",
+      "enabled": true,
+      "version": "4.5",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "AFT TO MM",
+      "enabled": true,
+      "version": "2.0",
+      "lastUpdate": "05.04.2026"
+    },
+    {
+      "name": "Odette",
+      "enabled": true,
+      "version": "|Config.toml hasn\u0027t version|",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "The Shayject V2",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "ChaBing I LOVE U Song Pack",
+      "enabled": true,
+      "version": "1.1",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Monster F2nd Edit by DSF",
+      "enabled": false,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "HATUSBOSHI song pack V1",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "PM\u0027s Present Song Pack",
+      "enabled": true,
+      "version": "1.2.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Tiny Me Kasane Teto",
+      "enabled": false,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Meeks\u0027 Edit Ports",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Snow Drive",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "jerry\u0027song pack 1 1.0",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Virtual to LIVE",
+      "enabled": true,
+      "version": "1.0.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "UtsuP Collection Pack",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "MD96SONGPACK",
+      "enabled": true,
+      "version": "1.01",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Zura 39 \u0026 Xamemeys Edit Pack",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Mild Song Pack",
+      "enabled": true,
+      "version": "V1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Mnmnmnvl Song Pack",
+      "enabled": false,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "sekkor song pack 3",
+      "enabled": true,
+      "version": "3.0",
+      "lastUpdate": "02.02.2026"
+    },
+    {
+      "name": "F2nd Song Pack",
+      "enabled": false,
+      "version": "1.03",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "X Charts Pack",
+      "enabled": true,
+      "version": "1.0.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "F2nd Charts Pack",
+      "enabled": false,
+      "version": "1.2",
+      "lastUpdate": "28.02.2026"
+    },
+    {
+      "name": "F Charts Pack",
+      "enabled": false,
+      "version": "1.0.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Custom Console Charts for Arcade Songs",
+      "enabled": false,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "PM\u0027s Custom Console Charts Pack",
+      "enabled": false,
+      "version": "1.0.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "2nd and extend chart pack - F2nd Compatible",
+      "enabled": true,
+      "version": "1.0.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Azuki3\u0027s XHD Module Pack",
+      "enabled": true,
+      "version": "1.52",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "EZFG\u0027s Song Pack",
+      "enabled": true,
+      "version": "1.21",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Synth Bunny\u0027s",
+      "enabled": false,
+      "version": "1.0.2",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "White School Uniform\u0027s",
+      "enabled": false,
+      "version": "1.0.3",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Starry Bunny Module Pack",
+      "enabled": false,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "arv\u0027s haku pack (1.19.1)",
+      "enabled": true,
+      "version": "|Config.toml hasn\u0027t version|",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "arv\u0027s luka pack (1.19.1)",
+      "enabled": true,
+      "version": "|Config.toml hasn\u0027t version|",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "arv\u0027s miku pack (1.19.0)",
+      "enabled": true,
+      "version": "|Config.toml hasn\u0027t version|",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "arv\u0027s neru pack (1.18.0)",
+      "enabled": true,
+      "version": "|Config.toml hasn\u0027t version|",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "arv\u0027s rin pack (1.19.0)",
+      "enabled": true,
+      "version": "|Config.toml hasn\u0027t version|",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "arv\u0027s teto pack (1.19.0)",
+      "enabled": true,
+      "version": "|Config.toml hasn\u0027t version|",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Zaako",
+      "enabled": true,
+      "version": "1.1.1",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Kaito-Aiyumi SongPack1",
+      "enabled": true,
+      "version": "1.2",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "AYNN song pack",
+      "enabled": true,
+      "version": "1.0.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Techno Magic Miku",
+      "enabled": true,
+      "version": "|Config.toml hasn\u0027t version|",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Miku Short Pants \u0026 Blouse",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "MNVL",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "NazoJ Song Pack",
+      "enabled": false,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "yppdports",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Blue Archive Miku",
+      "enabled": true,
+      "version": "|Config.toml hasn\u0027t version|",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Never Die",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "MAGA MAGA",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Tuyusongpack",
+      "enabled": true,
+      "version": "1.0.2",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Retry Now",
+      "enabled": true,
+      "version": "0.0.1",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "LaDD233 Song Pack  toxic waste",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Rabbit Hole Miku",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Saturate Chocolate",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Lustrous",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Racing Miku 2025",
+      "enabled": true,
+      "version": "|Config.toml hasn\u0027t version|",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "rishie-p miku",
+      "enabled": true,
+      "version": "|Config.toml hasn\u0027t version|",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "I Love You",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "LOVELY CAVITY",
+      "enabled": true,
+      "version": "[1.0]",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Hatsune Miku ga Suki na Kyoku o Utattekuretayo",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Pocari Miku",
+      "enabled": true,
+      "version": "1.0.1",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "GSC (2)",
+      "enabled": true,
+      "version": "|Config.toml hasn\u0027t version|",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Saiai Jinsei Runner",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Modulo miku neko figure",
+      "enabled": true,
+      "version": "|Config.toml hasn\u0027t version|",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Fumbletown Favorites 2",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "TOFTIR BIRTH",
+      "enabled": true,
+      "version": "V1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Toftir\u0027s Birthday Pack",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "MUSECA Song Pack",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Luminous Bunny (Discord Ver.)",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Disordered Self-Restraint Girl",
+      "enabled": true,
+      "version": "1.0.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Zetsubou-P Die Alone Mod",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Extra Sliders",
+      "enabled": false,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "dragonlady",
+      "enabled": true,
+      "version": "|Config.toml hasn\u0027t version|",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Say! Fanfare!",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Muse Dash Miku",
+      "enabled": true,
+      "version": "|Config.toml hasn\u0027t version|",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "16th Birthday Miku",
+      "enabled": true,
+      "version": "|Config.toml hasn\u0027t version|",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Module Accessories for Everyone",
+      "enabled": true,
+      "version": "0.30",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "MikuxLuka Outfit Swap",
+      "enabled": true,
+      "version": "|Config.toml hasn\u0027t version|",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Umamusume Song Pack",
+      "enabled": true,
+      "version": "|Config.toml hasn\u0027t version|",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "jerry\u0027s song pack 2",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "KAGAMINE RIN ADULT STYLE",
+      "enabled": true,
+      "version": "|Config.toml hasn\u0027t version|",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "yorupack2idkhowtonameitlol",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "mizore Song Pack",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Missing Edit PVBack Stages",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "SONG_PACK_02",
+      "enabled": true,
+      "version": "|Config.toml hasn\u0027t version|",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Discordiva",
+      "enabled": true,
+      "version": "1.0.2",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Otonoke Dandadan Opening",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Halloween CollaBOOrative Song Pack",
+      "enabled": true,
+      "version": "|Config.toml hasn\u0027t version|",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Opal and Nom\u0027s Edit Ports",
+      "enabled": true,
+      "version": "0.5",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "2nd and extend chart pack",
+      "enabled": true,
+      "version": "3.0.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "DK EDITS NC Port",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Neru - Abstract Nonsense",
+      "enabled": true,
+      "version": "V1",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Jason Song Pack 2",
+      "enabled": false,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "OIIA OIIA",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "nat\u0027s rlly cool songpack",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Hirari, Hirari",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Gorillaz Song Pack",
+      "enabled": true,
+      "version": "1",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "girl who saw ghost port",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Modulo de dishga fanloid",
+      "enabled": true,
+      "version": "|Config.toml hasn\u0027t version|",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "ZACC EDITS PORTS FIX",
+      "enabled": false,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Kaijuu ni Naritai",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Jingle Bells",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "AYNN song pack3",
+      "enabled": true,
+      "version": "1.0.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "NeuroSama",
+      "enabled": true,
+      "version": "0.2",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Project ONSOKU Pack v0.8.0",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "umbrella",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Ruu68x Song Pack",
+      "enabled": true,
+      "version": "2.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Maybe Maybe Mod",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Osiris Dance",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "Muni",
+      "enabled": true,
+      "version": "1.05",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "LAWSON",
+      "enabled": true,
+      "version": "|Config.toml hasn\u0027t version|",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "vivid",
+      "enabled": true,
+      "version": "|Config.toml hasn\u0027t version|",
+      "lastUpdate": "21.01.2026"
+    },
+    {
+      "name": "KuruFuru Wonderland",
+      "enabled": true,
+      "version": "1.04",
+      "lastUpdate": "22.01.2026"
+    },
+    {
+      "name": "Nano",
+      "enabled": true,
+      "version": "1.06",
+      "lastUpdate": "22.01.2026"
+    },
+    {
+      "name": "Yachiyo",
+      "enabled": true,
+      "version": "|Config.toml hasn\u0027t version|",
+      "lastUpdate": "01.02.2026"
+    },
+    {
+      "name": "cyan blue",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "08.03.2026"
+    },
+    {
+      "name": "PolterVocaloidSongPack",
+      "enabled": true,
+      "version": "1.1",
+      "lastUpdate": "03.02.2026"
+    },
+    {
+      "name": "ExtraCredits - MM UI",
+      "enabled": false,
+      "version": "|Config.toml hasn\u0027t version|",
+      "lastUpdate": "08.02.2026"
+    },
+    {
+      "name": "Idol Game Song Pack",
+      "enabled": true,
+      "version": "|Config.toml hasn\u0027t version|",
+      "lastUpdate": "11.02.2026"
+    },
+    {
+      "name": "COVER UP",
+      "enabled": true,
+      "version": "V1.1",
+      "lastUpdate": "11.02.2026"
+    },
+    {
+      "name": "Valentine\u0027s Day 2026 Collab Song Pack",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "15.02.2026"
+    },
+    {
+      "name": "Heartstar Song Pack",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "15.02.2026"
+    },
+    {
+      "name": "Taboo no iro",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "15.02.2026"
+    },
+    {
+      "name": "OPDPlus",
+      "enabled": true,
+      "version": "2.0",
+      "lastUpdate": "17.02.2026"
+    },
+    {
+      "name": "Shay Song Pack",
+      "enabled": true,
+      "version": "|Config.toml hasn\u0027t version|",
+      "lastUpdate": "19.03.2026"
+    },
+    {
+      "name": "project broken stage",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "20.02.2026"
+    },
+    {
+      "name": "grimhush song pack (2)",
+      "enabled": true,
+      "version": "1.1",
+      "lastUpdate": "22.02.2026"
+    },
+    {
+      "name": "Chinese Song Pack",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "23.02.2026"
+    },
+    {
+      "name": "MegaMixATSync",
+      "enabled": false,
+      "version": "0.1.0",
+      "lastUpdate": "23.02.2026"
+    },
+    {
+      "name": "DECO27 Module pack",
+      "enabled": true,
+      "version": "|Config.toml hasn\u0027t version|",
+      "lastUpdate": "24.02.2026"
+    },
+    {
+      "name": "LeaderBoardTestingMod",
+      "enabled": false,
+      "version": "2.4.5",
+      "lastUpdate": "28.02.2026"
+    },
+    {
+      "name": "New Classics",
+      "enabled": true,
+      "version": "1.2.0",
+      "lastUpdate": "13.02.2026"
+    },
+    {
+      "name": "Crystal Dress Miku",
+      "enabled": true,
+      "version": "|Config.toml hasn\u0027t version|",
+      "lastUpdate": "03.03.2026"
+    },
+    {
+      "name": "soide,",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "04.03.2026"
+    },
+    {
+      "name": "Fluticasone",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "08.03.2026"
+    },
+    {
+      "name": "AbsoluteQueen",
+      "enabled": true,
+      "version": "1.0.0",
+      "lastUpdate": "27.03.2026"
+    },
+    {
+      "name": "Module Job Application",
+      "enabled": true,
+      "version": "|Config.toml hasn\u0027t version|",
+      "lastUpdate": "09.03.2026"
+    },
+    {
+      "name": "Found Footage",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "13.03.2026"
+    },
+    {
+      "name": "AFTerglow Project",
+      "enabled": true,
+      "version": "2.0",
+      "lastUpdate": "13.03.2026"
+    },
+    {
+      "name": "Nitori\u0027s Song Pack 2",
+      "enabled": true,
+      "version": "1",
+      "lastUpdate": "15.03.2026"
+    },
+    {
+      "name": "Magical Mirai 2026 Miku",
+      "enabled": true,
+      "version": "|Config.toml hasn\u0027t version|",
+      "lastUpdate": "16.03.2026"
+    },
+    {
+      "name": "Bibidi Babidi Boo - Honey Popcorn (Project Heartbeat Mixed Chart Port)",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "16.03.2026"
+    },
+    {
+      "name": "!Onneb\u0027s Song Pack 3.1 Beta",
+      "enabled": true,
+      "version": "3.1 Beta",
+      "lastUpdate": "19.03.2026"
+    },
+    {
+      "name": "DaDaDaDaDaDaDaDaDaDa",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "21.03.2026"
+    },
+    {
+      "name": "PM\u0027s Song Pack Part 4",
+      "enabled": true,
+      "version": "1.2.0",
+      "lastUpdate": "21.03.2026"
+    },
+    {
+      "name": "Amagai Song Pack",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "28.03.2026"
+    },
+    {
+      "name": "PPPP",
+      "enabled": true,
+      "version": "1.0",
+      "lastUpdate": "02.04.2026"
+    },
+    {
+      "name": "Kitty Hoodie Teto",
+      "enabled": true,
+      "version": "|Config.toml hasn\u0027t version|",
+      "lastUpdate": "02.04.2026"
+    }
+  ]
+}

@@ -12,10 +12,13 @@ target/
 *.iml
 *.ipr
 
-### config files ###
+### useless/config files ###
 2.0.rar
 config.txt
 SongViewerInfo.json
+sv_settings.config
+/src/main.rar
+/src/main/java/module-info.rar
 
 ### Eclipse ###
 .apt_generated

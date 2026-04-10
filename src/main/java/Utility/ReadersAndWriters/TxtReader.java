@@ -1,7 +1,8 @@
 package Utility.ReadersAndWriters;
 
-import CustomExceptions.LogsTypes;
-import Utility.Logs;
+import LogicAndObjects.LogsAndNotifications.LogLevel;
+import LogicAndObjects.LogsAndNotifications.LogType;
+import LogicAndObjects.LogsAndNotifications.LogWorker;
 
 import java.io.File;
 import java.io.IOException;
@@ -20,6 +21,14 @@ public abstract class TxtReader {
         file = new File(pathToFile + "\\" + fileName);
     }
 
+    public final ArrayList<String> readAll() {
+        try {
+            return (ArrayList<String>) Files.readAllLines(file.toPath(), StandardCharsets.UTF_8);
+        } catch (IOException e) {
+            LogWorker.out(LogLevel.CRITICAL, LogType.FILE_IO, getClass(), "Reading error " + file.getAbsolutePath(), e);
+        }
+        return null;
+    }
     public final ArrayList<String> read() {
         try {
             ArrayList<String> list = (ArrayList<String>) Files.readAllLines(file.toPath(), StandardCharsets.UTF_8);
@@ -31,10 +40,7 @@ public abstract class TxtReader {
             });
             return output;
         } catch (IOException e) {
-            Logs log = new Logs(LogsTypes.CRITICAL);
-            log.out(file.getAbsolutePath());
-            log.out("Reading error");
-            e.printStackTrace();
+            LogWorker.out(LogLevel.CRITICAL, LogType.FILE_IO, getClass(), "Reading error " + file.getAbsolutePath(), e);
         }
         return null;
     }
